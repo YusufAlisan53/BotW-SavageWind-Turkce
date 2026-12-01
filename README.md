@@ -55,21 +55,26 @@ Bugüne kadar internette dolaşan çoğu *Breath of the Wild* Türkçe yaması; 
 
 ---
 
-## Kurulum (Savage Wind 0.7.0-beta.1+ — Windows)
+## Kurulum (Savage Wind 0.7.0-beta.1+ — Windows PC, Steam Deck, Linux, ROG Ally & Legion Go)
 
-### Yöntem 1: Hazır Sürüm Paketi ile Tek Tıkla Kurulum (Önerilen — En Kolay)
+### Yöntem 1: Windows PC, ROG Ally & Legion Go — Tek Tıkla Otomatik Kurulum (Önerilen)
 1. Sağ menüdeki [**Releases (Sürümler)**](https://github.com/YusufAlisan53/BotW-SavageWind-Turkce/releases/latest) sayfasından güncel **`BotW-1.9.0-SavageWind-Turkce-v1.1.0.zip`** dosyasını indirin ve bir klasöre çıkarın.
 2. İçindeki **`otomatik_kur.bat`** dosyasına çift tıklayın.
 3. `savagewind.exe` dosyasının bulunduğu **`Savage Wind`** klasörünü pencereye sürükleyip bırakın (veya yolunu yapıştırıp Enter'a basın).
 4. Script; yamayı **Savage Wind 0.7.0+ Yerleşik Mod Yöneticisi** yapısına (`mods\BotW-Turkce-Yama\romfs\` — metin + Türkçe karakterli font + RSTB) kurar, `mods.txt` içinde otomatik etkinleştirir ve güncel `0.7.0-beta.1 / nightly` Türkçe PC menüsünü (`lang\`) yükler.
 5. **Savage Wind Configuration → Ayarlar > Modlar** altından modun açık olduğunu görebilir, **Dil > Metin: English (EU / EUen)** seçili olduğundan emin olup oyunu başlatabilirsiniz!
 
-### Yöntem 2: Kaynak Depodan Yerel Derleme (Geliştiriciler İçin)
+### Yöntem 2: Steam Deck & Linux — Manuel Kurulum (30 Saniye)
+1. [**Releases (Sürümler)**](https://github.com/YusufAlisan53/BotW-SavageWind-Turkce/releases/latest) sayfasından **`BotW-1.9.0-SavageWind-Turkce-v1.1.0.zip`** dosyasını indirip açın.
+2. Paketteki **`mods`** ve **`lang`** klasörlerini Savage Wind veri klasörünüzün içine kopyalayın (varsayılan: `~/.local/share/savagewind/`).
+3. **Savage Wind Configuration → Ayarlar > Modlar** altından **`BotW-Turkce-Yama`** modunu açın (ON), **Dil > Metin** ayarının **English (EU / EUen)** olduğundan emin olup oyunu başlatın!
+
+### Yöntem 3: Kaynak Depodan Yerel Derleme (Geliştiriciler İçin)
 1. Bu depoyu indirin (**Code → Download ZIP** veya `git clone`) ve bir klasöre çıkarın.
 2. **`kurulum.bat`** dosyasına çift tıklayıp `extracted\romfs` içeren **Savage Wind** klasör yolunu girin.
 3. `BotwTr.exe`, `metin/tr/` içindeki 1.059 JSON dosyasını kendi yasal `Bootup_EUen.pack` ve `RSTB` dosyalarınızdan yerel olarak derleyip `mods\BotW-Turkce-Yama\romfs\` içine kurar ve `lang/` menü paketini kopyalar. *(Not: Türkçe karakterler `ğ, ı, İ, ş` için Yöntem 1'deki hazır pakette yer alan hibrit Türkçe font önerilir.)*
 
-### Yöntem 3: Yalnızca Savage Wind PC İstemci Menülerini Türkçe Yapmak
+### Yöntem 4: Yalnızca Savage Wind İstemci Menülerini Türkçe Yapmak
 * `lang\en.txt` ve `lang\tr.txt` dosyalarını `savagewind.ini` dosyasının yanındaki `lang\` klasörüne kopyalamanız yeterlidir.
 
 ---
