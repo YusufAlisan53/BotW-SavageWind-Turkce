@@ -1,24 +1,27 @@
 @echo off
-chcp 65001 >nul
 setlocal EnableDelayedExpansion
-title BotW 1.9.0 (Savage Wind 0.7.0+) - %100 Turkce Yama Kurulumu
+title BotW 1.9.0 (Savage Wind 0.7.0+) - Kaynaktan Turkce Yama Kurulumu
 
 echo ======================================================================
 echo   The Legend of Zelda: Breath of the Wild (1.9.0 / Savage Wind 0.7.0+)
-echo                  %%100 Turkce Yama Kurulum Araci (v1.1.0)
+echo                %%100 Turkce Yama Kurulum Araci (v1.1.0)
 echo               Turkce Yerellestirme: Yusuf Talha Alisan
 echo                 https://github.com/YusufAlisan53
 echo ======================================================================
 echo.
-echo Savage Wind klasorunuzu (savagewind.exe olan klasor) surukleyip birakin
-echo veya tam yolunu yapistirip Enter'a basin:
+echo Acilan pencerede savagewind.exe dosyasini secin...
 echo.
-set /p "SWDIR=Savage Wind klasoru: "
-set "SWDIR=%SWDIR:"=%"
-if "%SWDIR:~-1%"=="\" set "SWDIR=%SWDIR:~0,-1%"
+
+set "SWDIR="
+for /f "usebackq delims=" %%I in (`powershell -NoProfile -STA -Command "Add-Type -AssemblyName System.Windows.Forms; $d = New-Object System.Windows.Forms.OpenFileDialog; $d.Title = 'savagewind.exe dosyasini secin'; $d.Filter = 'Savage Wind (savagewind.exe)|savagewind.exe|Tum Dosyalar (*.*)|*.*'; if ($d.ShowDialog() -eq [System.Windows.Forms.DialogResult]::OK) { Split-Path -Parent $d.FileName }"`) do set "SWDIR=%%I"
+
+if "%SWDIR%"=="" (
+    echo [IPTAL] Klasor secilmedi. Kurulum iptal edildi.
+    pause
+    exit /b 1
+)
 
 if not exist "%SWDIR%\extracted\romfs\Pack\Bootup_EUen.pack" (
-    echo.
     echo [HATA] "%SWDIR%\extracted\romfs\Pack\Bootup_EUen.pack" bulunamadi!
     echo Lutfen once Savage Wind icinden oyun dosyalarini cikardiginizdan emin olun.
     pause
@@ -30,8 +33,7 @@ set "MODROMFS=%SWDIR%\mods\BotW-Turkce-Yama\romfs"
 if not exist "%MODROMFS%" mkdir "%MODROMFS%"
 if not exist "%SWDIR%\lang" mkdir "%SWDIR%\lang"
 
-echo.
-echo [1/3] Savage Wind PC istemci menuleri kopyalaniyor (lang\en.txt, tr.txt)...
+echo [1/3] Savage Wind PC istemci menuleri kopyalaniyor...
 copy /Y "%SCRIPTDIR%lang\en.txt" "%SWDIR%\lang\en.txt" >nul
 copy /Y "%SCRIPTDIR%lang\tr.txt" "%SWDIR%\lang\tr.txt" >nul
 
@@ -59,8 +61,7 @@ if not exist "%SWDIR%\mods.txt" (
 echo.
 echo ======================================================================
 echo   KURULUM BASARIYLA TAMAMLANDI!
-echo   - Mod klasoru : %SWDIR%\mods\BotW-Turkce-Yama\romfs
-echo   - Modlar      : Savage Wind ^> Ayarlar ^> Modlar altindan yonetilebilir
-echo   - Dil ayari   : Language ^> Text: English (EUen^) secili olsun
+echo   - Mod klasoru : %MODROMFS%
+echo   - Dil ayari   : Dil ^> Metin: English (EU / EUen^) secili olsun.
 echo ======================================================================
 pause
