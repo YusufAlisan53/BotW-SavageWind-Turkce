@@ -60,7 +60,7 @@ Bugüne kadar internette dolaşan çoğu *Breath of the Wild* Türkçe yaması; 
 ### Yöntem 1: Windows PC, ROG Ally & Legion Go — Tek Tıkla Otomatik Kurulum (Önerilen)
 1. Sağ menüdeki [**Releases (Sürümler)**](https://github.com/YusufAlisan53/BotW-SavageWind-Turkce/releases/latest) sayfasından güncel **`BotW-1.9.0-SavageWind-Turkce-v1.1.0.zip`** dosyasını indirin ve bir klasöre çıkarın.
 2. İçindeki **`otomatik_kur.bat`** dosyasına çift tıklayın.
-3. `savagewind.exe` dosyasının bulunduğu **`Savage Wind`** klasörünü pencereye sürükleyip bırakın (veya yolunu yapıştırıp Enter'a basın).
+3. Açılan Windows penceresinde **`savagewind.exe`** dosyasını seçip **Aç** butonuna basın.
 4. Script; yamayı **Savage Wind 0.7.0+ Yerleşik Mod Yöneticisi** yapısına (`mods\BotW-Turkce-Yama\romfs\` — metin + Türkçe karakterli font + RSTB) kurar, `mods.txt` içinde otomatik etkinleştirir ve güncel `0.7.0-beta.1 / nightly` Türkçe PC menüsünü (`lang\`) yükler.
 5. **Savage Wind Configuration → Ayarlar > Modlar** altından modun açık olduğunu görebilir, **Dil > Metin: English (EU / EUen)** seçili olduğundan emin olup oyunu başlatabilirsiniz!
 
