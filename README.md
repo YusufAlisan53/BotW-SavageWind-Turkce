@@ -1,0 +1,86 @@
+# The Legend of Zelda: Breath of the Wild (1.9.0 / Savage Wind) — %100 Türkçe Yerelleştirme
+
+**The Legend of Zelda: Breath of the Wild** (*Switch 1.9.0 / Savage Wind PC Recomp*) için **sıfırdan**, hiçbir makine çevirisi yamasına yaslanmadan, tamamen edebi tutarlılık, karakter/ırk lehçeleri ve bit-düzeyinde mühendislik doğrulamasıyla hazırlanmış **%100 Türkçe yerelleştirme projesi** ve **Savage Wind PC istemcisi Türkçe dil paketi**.
+
+> **Yasal Uyarı / Legal Notice**
+> Bu depo (repository) Nintendo'ya ait hiçbir telifli ikili oyun dosyası (`.pack`, `.ssarc`, `.sbfarc`, `.srsizetable`, ROM/NSP, anahtar veya şifre çözücü) **barındırmaz**. Depoda yalnızca özgün Türkçe yerelleştirme verileri, açık kaynaklı `BotwTr` yama derleyicisi (MIT) ve Savage Wind PC istemcisi arayüz dil paketi bulunur. Oyunu Türkçe oynamak için kendi yasal oyun dosyalarınıza (`Savage Wind\extracted\romfs`) sahip olmanız gerekir.
+
+---
+
+## Neden Bu Yama? (Mevcut Türkçe Yamalarla Mantıklı Kıyas)
+
+Bugüne kadar internette dolaşan çoğu *Breath of the Wild* Türkçe yaması; eski oyun sürümlerine (1.6.0 / 1.8.2) uyarlanmış, makine çevirisi artıklarıyla dolu, 1.9.0 / Savage Wind üzerinde kırılan veya oyun içi menülere reklam/imza artıkları bırakan projelerdir. Bu proje **sıfırdan, profesyonel yerelleştirme standartlarıyla** inşa edildi:
+
+| Karşılaştırma Kriteri | Piyasadaki Eski / Makine Türkçe Yamalar | **Bu Proje (`BotW-SavageWind-Turkce`)** |
+| :--- | :--- | :--- |
+| **1.9.0 & Savage Wind Uyumu** | Eski sürümlere (1.6 / 1.8.2) yamalı; 1.9.0'da eksik metin, bozuk RSTB veya çökme riski | **%100 1.9.0 Native** — `BotwTr` ile bit-düzeyinde **`KAYIPSIZ` roundtrip** (`1.096 dosya, 31.117 metin, 0 bayt sapma`) |
+| **Çeviri Kalitesi & Deyimler** | Birebir makine çevirisi (*"kılık değiştirmiş nimet"*, *"Kalkan Kayışı"*, *"Klarnet Sahili"*, *"Mina güvende olduğun için bu Hylian'a teşekkür et"*) | **Doğal, akıcı, edebi Türkçe** (*"şer gibi görünse de şimdilik hayırlı"*, *"Kalkan Sörfü"*, *"Clarnet Sahili"*, *"Tanrıça Hylia'ya şükürler olsun ki Mina güvende"*) |
+| **Terim & İmla Bütünlüğü** | Aynı oyunda `Kutsal Canavar / İlahi Canavar`, `Paraşüt / Planör`, `Hylian'lar / Hylianlar` karmaşası | **%99,9 Tutarlılık:** `516/516` *İlahi Canavar*, `135/135` *Sheikah Tableti*, `112/112` *Dayanıklılık*, `46/46` *Usta Kılıç*, `35/35` *Elektrik Oku*, `0` ırk kesme hatası |
+| **Irk Lehçeleri & Mizah** | Düz, ruhsuz ve birbirinin aynısı diyaloglar; bozulan bulmacalar | **Gerudo dili korunmuş** (`Sav'otta / vai / voe / vaba` + doğru Türkçe ekler), **Goron `goro` ağzı**, **Ozan Kass'ın kafiyeli/ölçülü şarkıları**, **Kum Foku esprileri** (*"Almayan fok pişman olur!"*), **GSC♦ Gizli Kulüp** ve **`L...K` isim bulmacası** Türkçeye birebir uyarlı |
+| **Hitap (`Sen / Siz`) Disiplini** | Aynı paragrafta `sen` başlayıp `siz` biten diyaloglar | Her karakter ve görev günlüğünde baştan sona sabit hitap disiplini |
+| **Temizlik & Güvenilirlik** | Oyun içi menülerde reklam/grup artıkları (`Sinnerclown` vb.), bozuk kontrol etiketleri | **0 reklam, 0 QA hatası** (`27.745 / 27.745` satır otomatik etiket ve font denetiminden geçmiş) |
+| **Savage Wind PC Menüsü** | İngilizce kalır | **%100 Türkçe** (`1.687 / 1.687` başlatıcı ve oyun içi F1 ayar menüsü + resmi [PR #1396](https://github.com/Revivedx/SavageWindRecomp/pull/1396)) |
+
+---
+
+## Proje İstatistikleri (%100 Tamamlandı)
+
+* **Kapsam:** Ana Oyun + DLC 1 (*The Master Trials*) + DLC 2 (*The Champions' Ballad*)
+* **Çevrilen Dosya:** `1.059 / 1.059` (**%100**)
+* **Çevrilen Satır:** `27.745 / 27.745` (**%100**)
+* **İngilizce Kelime → Yazılan Türkçe Kelime:** `397.339` → **`287.407` Türkçe kelime**
+* **Otomatik Kalite Denetimi (`BotwTr qa`):** **0 hata (`QA GECTI`)**
+* **Kayıpsızlık Testi (`BotwTr roundtrip`):** `1.096 dosya / 31.117 metin — 0 fark — KAYIPSIZ`
+
+| Faz | Kategori | Satır | Oran |
+| :---: | :--- | :---: | :---: |
+| **Faz 1** | Ana Hikaye, Ara Sahneler, Menüler, Görev Günlüğü, İpuçları (`DemoMsg`, `LayoutMsg`, `QuestMsg`, `ShoutMsg`, `StaticMsg`, `Tips`) | `5.111 / 5.111` | **%100,0** |
+| **Faz 2** | Tüm Silahlar, Zırhlar, Yemekler, Düşmanlar ve Hyrule Ansiklopedisi (`ActorType`) | `3.205 / 3.205` | **%100,0** |
+| **Faz 3** | Tüm Dünya NPC Diyalogları, Yan Görevler, Günlükler ve Mini Oyunlar (`EventFlowMsg` — `G01–G10`) | `19.425 / 19.425` | **%100,0** |
+| **İstemci** | Savage Wind PC Başlatıcı & Oyun İçi Ayarlar Menüsü (`lang/en.txt`, `lang/tr.txt`) | `1.687 / 1.687` | **%100,0** |
+
+---
+
+## Örnek Çeviriler (Üslup Vitrini)
+
+* **Impa (`Demo105_0` — Destansı / Masalsı Ton):**
+  > *"Hyrule kraliyet ailesinin tarihi, aynı zamanda Felaket Ganon'un da tarihidir; çağlar boyunca süregelen kadim bir şerrin."*
+* **Prenses Zelda'nın Günlüğü (`TwnObj_HyruleCastleBook_A_02` — Kraliyet Dili):**
+  > *"Ah, bu düşünceleri zihnimde evirip çevirmek içimi daraltıyor. Sanırım bu gecelik istirahate çekilsem iyi olacak."*
+* **Prens Sidon (`Npc_ZoraB001` — Coşkulu & Samimi):**
+  > *"Sırf yurdumuzu kurtarmaya yardım etmek için konseyimizdeki o yaşlı morukların tüm itirazlarını aşmayı başardın!"*
+* **Frelly (`Npc_oasis020` — Gerudo Kum Foku Mizahı):**
+  > *"Vasaaq! Uçsuz bucaksız Gerudo Çölü'nü aşacaksan, kum foku şart! Almayan fok pişman olur!"*
+
+---
+
+## Kurulum (Savage Wind — Windows)
+
+### Yöntem 1: Kaynak Depodan Tek Tıkla Yerel Derleme (Önerilen)
+1. Bu depoyu indirin (**Code → Download ZIP**) ve bir klasöre çıkarın.
+2. **`kurulum.bat`** dosyasına çift tıklayın.
+3. `savagewind.exe` ve `extracted\romfs` klasörünün bulunduğu **Savage Wind** klasör yolunu yapıştırın.
+4. Script, kendi yasal `extracted\romfs` dosyalarınızdan Türkçe yama paketini yerel olarak derler, Savage Wind PC menüsünü (`lang/`) kurar ve `launch-flags.txt` dosyasını otomatik ayarlar.
+5. Savage Wind ayarlarında **Language → Text: English (EU)** (`text_language = EUen`) seçili olduğundan emin olup oyunu başlatın!
+
+### Yöntem 2: Yalnızca Savage Wind PC İstemci Menülerini Türkçe Yapmak
+* `lang\en.txt` ve `lang\tr.txt` dosyalarını `savagewind.ini` dosyasının yanındaki `lang\` klasörüne kopyalamanız yeterlidir.
+
+---
+
+## Depo Yapısı
+* `metin/tr/` — 1.059 dosyalık %100 Türkçe yerelleştirme veritabanı (açık, okunabilir JSON)
+* `sozluk/` — Ortak terminoloji sözlüğü (`glossary.json`) ve Faz 1–2–3 üslup/lehçe rehberleri
+* `lang/` — Savage Wind PC istemcisi Türkçe dil paketi (`en.txt`, `tr.txt`)
+* `araclar/BotwTr/` — Açık kaynak .NET 10 / C# SARC + Yaz0 + MSBT + RSTB yama derleyici ve QA aracı
+* `ceviri_raporu.md` — Detaylı kategori ve bölge raporu
+
+---
+
+## Emeği Geçenler ve İletişim
+* **Türkçe Yerelleştirme & Proje Geliştiricisi:** **Yusuf Talha Alişan**
+  * GitHub: [github.com/YusufAlisan53](https://github.com/YusufAlisan53)
+  * X (Twitter): [x.com/benyudufbey](https://x.com/benyudufbey)
+  * Instagram: [instagram.com/yusuftalisan](https://www.instagram.com/yusuftalisan/)
+
+*Bu projedeki özgün Türkçe çeviri metinleri ve `BotwTr` araç kodları **MIT Lisansı** ile paylaşılmaktadır. The Legend of Zelda: Breath of the Wild, Nintendo'nun tescilli markasıdır.*
