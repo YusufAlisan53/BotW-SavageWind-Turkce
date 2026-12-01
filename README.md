@@ -56,14 +56,19 @@ Bugüne kadar internette dolaşan çoğu *Breath of the Wild* Türkçe yaması; 
 
 ## Kurulum (Savage Wind — Windows)
 
-### Yöntem 1: Kaynak Depodan Tek Tıkla Yerel Derleme (Önerilen)
-1. Bu depoyu indirin (**Code → Download ZIP**) ve bir klasöre çıkarın.
-2. **`kurulum.bat`** dosyasına çift tıklayın.
-3. `savagewind.exe` ve `extracted\romfs` klasörünün bulunduğu **Savage Wind** klasör yolunu yapıştırın.
-4. Script, kendi yasal `extracted\romfs` dosyalarınızdan Türkçe yama paketini yerel olarak derler, Savage Wind PC menüsünü (`lang/`) kurar ve `launch-flags.txt` dosyasını otomatik ayarlar.
+### Yöntem 1: Hazır Sürüm Paketi ile Tek Tıkla Kurulum (Önerilen — En Kolay)
+1. Sağ menüdeki [**Releases (Sürümler)**](https://github.com/YusufAlisan53/BotW-SavageWind-Turkce/releases/latest) sayfasından güncel **`BotW-1.9.0-SavageWind-Turkce-v1.0.zip`** dosyasını indirin ve bir klasöre çıkarın.
+2. İçindeki **`otomatik_kur.bat`** dosyasına çift tıklayın.
+3. `savagewind.exe` dosyasının bulunduğu **`Savage Wind`** klasörünü pencereye sürükleyip bırakın (veya yolunu yapıştırıp Enter'a basın).
+4. Script; Türkçe oyun yamasını (`turkce_yama\` — metin + Türkçe karakterli font + RSTB), Savage Wind PC menüsünü (`lang\`) ve `launch-flags.txt` ayarını otomatik olarak kurar.
 5. Savage Wind ayarlarında **Language → Text: English (EU)** (`text_language = EUen`) seçili olduğundan emin olup oyunu başlatın!
 
-### Yöntem 2: Yalnızca Savage Wind PC İstemci Menülerini Türkçe Yapmak
+### Yöntem 2: Kaynak Depodan Yerel Derleme (Geliştiriciler İçin)
+1. Bu depoyu indirin (**Code → Download ZIP** veya `git clone`) ve bir klasöre çıkarın.
+2. **`kurulum.bat`** dosyasına çift tıklayıp `extracted\romfs` içeren **Savage Wind** klasör yolunu girin.
+3. `BotwTr.exe`, `metin/tr/` içindeki 1.059 JSON dosyasını kendi yasal `Bootup_EUen.pack` ve `RSTB` dosyalarınızdan yerel olarak derler ve `lang/` menü paketini kurar. *(Not: Türkçe karakterler `ğ, ı, İ, ş` için Yöntem 1'deki hazır pakette yer alan Türkçe font önerilir.)*
+
+### Yöntem 3: Yalnızca Savage Wind PC İstemci Menülerini Türkçe Yapmak
 * `lang\en.txt` ve `lang\tr.txt` dosyalarını `savagewind.ini` dosyasının yanındaki `lang\` klasörüne kopyalamanız yeterlidir.
 
 ---
