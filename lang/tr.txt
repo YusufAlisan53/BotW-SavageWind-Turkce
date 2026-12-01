@@ -132,7 +132,7 @@ Upscaler mode	Ölçekleyici modu
 Off: full resolution. AMD FSR 1: renders smaller, then upscales.	Kapalı: tam çözünürlük. AMD FSR 1: daha düşük çözünürlükte işler, sonra büyütür.
 Off: the 3D image renders at the window's resolution. AMD FSR 1: it renders smaller (the mode below), then FSR 1's edge-aware upscaling and sharpening bring it to the window. The HUD and menus always render at the window's resolution.	Kapalı: 3B görüntü pencere çözünürlüğünde işlenir. AMD FSR 1: daha küçük işlenir (aşağıdaki mod), ardından FSR 1 kenar duyarlı ölçekleme ve keskinleştirme ile pencereye büyütür. HUD ve menüler her zaman pencere çözünürlüğünde işlenir.
 AMD FSR 3 is coming in a later version.	AMD FSR 3 sonraki bir sürümde gelecek.
-NVIDIA DLSS: like FSR 3, but NVIDIA's machine learning rebuilds the image. For NVIDIA RTX graphics cards on Windows, with NVIDIA's DLSS library, which Savage Wind Configuration downloads.	NVIDIA DLSS: FSR 3 gibidir, ancak görüntüyü NVIDIA'nın yapay zekâsı yeniden oluşturur. Windows'ta NVIDIA RTX ekran kartları içindir; gerekli DLSS kütüphanesini Savage Wind Configuration indirir.
+NVIDIA DLSS: like FSR 3, but NVIDIA's machine learning rebuilds the image. For NVIDIA RTX graphics cards on Windows and Linux, with NVIDIA's DLSS library, which Savage Wind Configuration downloads.	NVIDIA DLSS: FSR 3 gibidir ancak görüntüyü NVIDIA'nın yapay zekası yeniden oluşturur. Windows ve Linux'taki NVIDIA RTX ekran kartları içindir; gerekli DLSS kitaplığını Savage Wind Yapılandırma indirir.
 Its DLAA mode keeps the full resolution and only smooths edges.	DLAA modu tam çözünürlüğü korur ve yalnızca kenarları yumuşatır.
 How the game's image (1920 x 1080) is scaled up to a bigger window. Off: plain (bilinear) scaling. MetalFX: Apple's upscaler, sharper.\n\nRendering below the window's size (the modes below) is coming in a later version.	Oyun görüntüsünün (1920 x 1080) daha büyük bir pencereye nasıl ölçekleneceği. Kapalı: düz (çift doğrusal) ölçekleme. MetalFX: Apple'ın daha keskin ölçekleyicisi.\n\nPencere boyutunun altında işleme (aşağıdaki modlar) sonraki bir sürümde gelecek.
 Ultra Quality	Ultra Kalite
@@ -160,16 +160,17 @@ Renders smaller, then upscales. Coming in a later version.	Daha küçük işler,
 Coming in a later version.	Sonraki bir sürümde gelecek.
 How much smaller the game renders before the upscaler brings it to the window, on each side: Native 1x (FSR 3, FSR 4 and XeSS), Ultra Quality 1.3x, Quality 1.5x, Balanced 1.7x, Performance 2x, Ultra Performance 3x. Smaller is faster and softer.	Ölçekleyici görüntüyü pencere boyutuna getirmeden önce oyunun her kenarda ne kadar küçük işleneceği: Doğal 1x (FSR 3, FSR 4 ve XeSS), Ultra Kalite 1.3x, Kalite 1.5x, Dengeli 1.7x, Performans 2x, Ultra Performans 3x. Daha küçük değer daha hızlı ve daha yumuşak görüntü sunar.
 How much smaller the game renders before the upscaler brings it to the window, on each side: DLAA 1x, Ultra Quality 1.3x, Quality 1.5x, Balanced 1.7x, Performance 2x, Ultra Performance 3x. Smaller is faster and softer.	Ölçekleyici görüntüyü pencere boyutuna getirmeden önce oyunun her kenarda ne kadar küçük işleneceği: DLAA 1x, Ultra Kalite 1.3x, Kalite 1.5x, Dengeli 1.7x, Performans 2x, Ultra Performans 3x. Daha küçük değer daha hızlı ve daha yumuşak görüntü sunar.
-Rendering at %.0f x %.0f.	%.0f x %.0f çözünürlüğünde işleniyor.
+Renders at %d x %d of the %d x %d window.	%d x %d boyutunda işlenir (%d x %d pencere için).
+Output: %s.	Çıktı: %s.
 Smooths jagged edges of the game image before it is scaled to the window. SMAA: finds the edges and blends only along them, so textures stay sharp. Most useful with an upscaler.	Görüntü pencereye ölçeklenmeden önce tırtıklı kenarları yumuşatır. SMAA: kenarları bulur ve yalnızca onlar boyunca harmanlar, böylece dokular keskin kalır. En çok ölçekleyiciyle faydalıdır.
 Anti-aliasing	Kenar yumuşatma
 Anisotropic filtering	Anizotropik filtreleme
 Render scale	İşleme ölçeği
 Below 100%: faster, blurrier. Above 100%: renders bigger, then shrinks to the window. Smoothest edges.	100%: altı daha hızlı ama bulanık. 100%: üstü daha büyük işleyip pencereye küçültür, en pürüzsüz kenarları verir.
-Below 100% the game renders at a lower resolution than the window and is scaled up to it: faster, but blurrier (50% is a quarter of the pixels, for weak graphics cards). Above 100% it renders at a higher resolution and is scaled down to it, the cleanest way to smooth edges and shimmer. 200% is 4x the pixels: for fast graphics cards.	%100'ün altında oyun pencereden daha düşük çözünürlükte işlenir ve büyütülür: daha hızlı ama daha bulanık (%50, piksel sayısının dörtte biridir; zayıf ekran kartları için). %100'ün üzerinde daha yüksek çözünürlükte işlenir ve küçültülür; kenarları ve titremeyi yumuşatmanın en temiz yoludur. %200, 4 kat piksel demektir; güçlü ekran kartları içindir.
-Always 100% in Native and DLAA modes.	Doğal ve DLAA modlarında her zaman %100.
-Up to 100% while FSR 3, FSR 4, XeSS or DLSS is on.	FSR 3, FSR 4, XeSS veya DLSS açıkken en fazla %100.
-With FSR 3, FSR 4, XeSS or DLSS it stops at 100%, because they can't use an image bigger than the window. In Native and DLAA modes it's always 100%.	FSR 3, FSR 4, XeSS veya DLSS etkinken pencereden büyük görüntü kullanamadıkları için %100'de sınırlanır. Doğal ve DLAA modlarında her zaman %100'dür.
+Below 100% the game renders at a lower resolution than the window and is scaled up to it: faster, but blurrier (50% is a quarter of the pixels, for weak graphics cards). Above 100% it renders at a higher resolution and is scaled down to it, the cleanest way to smooth edges and shimmer. 200% is 4x the pixels: for fast graphics cards.	100% threshold (eşik) altında oyun pencereden daha düşük çözünürlükte işlenir ve büyütülür: daha hızlı ama bulanık (50% ise pikselin dörtte biri, zayıf kartlar için). 100% ise en temiz dengedir; üstü kenarları yumuşatır. 200% ise 4 kat piksel demektir; güçlü ekran kartları içindir.
+Always 100% in Native and DLAA modes.	Doğal ve DLAA modlarında her zaman 100% ile çalışır.
+Up to 100% while FSR 3, FSR 4, XeSS or DLSS is on.	FSR 3, FSR 4, XeSS veya DLSS açıkken en fazla 100% window ölçeğine kadar çıkar.
+With FSR 3, FSR 4, XeSS or DLSS it stops at 100%, because they can't use an image bigger than the window. In Native and DLAA modes it's always 100%.	FSR 3, FSR 4, XeSS veya DLSS ile 100%, değerinde durur; çünkü pencereden büyük görüntü kullanamazlar. Doğal ve DLAA modlarında her zaman 100%.
 Sharper ground and paths at a distance. Off: as on the console.	Uzaktaki zemin ve yolları keskinleştirir. Kapalı: konsoldaki gibi.
 Sharpening (AMD CAS)	Keskinleştirme (AMD CAS)
 Sharpens the 3D image, not the HUD. Most useful with FSR 1.	HUD'u değil, yalnızca 3B görüntüyü keskinleştirir. En çok FSR 1 ile faydalıdır.
@@ -183,7 +184,7 @@ The game's volume. 100% is the game's own level; above it, louder.	Oyunun ses d�
 Shrine sensor volume	Tapınak sensörü sesi
 Volume of the Sheikah Slate sensor beeps. 0% silences the sensor.	Sheikah Tableti sensör bip seslerinin düzeyi. 0% sensörü susturur.
 Music volume	Müzik sesi
-Volume of the game's music. Sound effects and voices keep their volume. 0% turns the music off.	Oyun müziğinin ses düzeyi. Ses efektleri ve konuşmalar etkilenmez. %0 müziği kapatır.
+Volume of the game's music. Sound effects and voices keep their volume. 0% turns the music off.	Oyun müziğinin ses düzeyi. Ses efektleri ve konuşmalar etkilenmez. 0% tutarı müziği kapatır.
 Audio output	Ses çıkışı
 Stereo	Stereo
 Surround 5.1	Surround 5.1
@@ -420,6 +421,8 @@ In the game's menus, pressing past the last item goes to the first, and back.	Oy
 Prompts follow action bindings	İpuçları tuş atamalarını izler
 In play, prompts show the buttons you bound, the rune's in its own spot.	Oyun sırasında ipuçları atadığınız düğmeleri, rün ise kendi konumundaki düğmeyi gösterir.
 Left stick dead zone	Sol çubuk ölü bölgesi
+Right stick menu debounce	Sağ çubuk menü sıçrama filtresi
+Ignore brief opposite movements when the right stick snaps back in menus and quick menus.	Menülerde ve hızlı menülerde sağ çubuk bırakıldığında oluşan anlık ters geri sekme hareketlerini yok sayar.
 Right stick dead zone	Sağ çubuk ölü bölgesi
 How far the stick must move before it counts. Raise it if the stick drifts.	Çubuğun algılanması için ne kadar hareket etmesi gerektiği. Çubuk kayıyorsa (drift) artırın.
 Only the mouse. The camera Y-axis option inverts both.	Yalnızca fare için. Kamera Y ekseni ayarı her ikisini de ters çevirir.
@@ -447,6 +450,8 @@ Weapon wear	Silah aşınması
 How fast weapons, bows and shields wear out. Fairy: never. Hylian: the game's own.	Silah, yay ve kalkanların ne kadar hızlı aşındığı. Peri: asla kırılmaz. Hylian: oyunun kendi ayarı.
 Infinite arrows	Sınırsız ok
 Shooting a bow uses up no arrows. You still need one to shoot.	Yayla atış yapmak ok harcamaz. Atmak için yine de en az bir ok gerekir.
+Cooking great success	Yemeklerde daima büyük başarı
+Every dish cooked at a cooking pot is a great success, with its bonus effect.	Tencerede pişirilen her yemek ekstra etkisiyle birlikte büyük başarı olarak çıkar.
 God mode	Ölümsüzlük
 Link takes no damage.	Link hiç hasar almaz.
 One-hit kill	Tek vuruşta öldür
@@ -548,6 +553,7 @@ Precompile shaders	Gölgelendiricileri ön derle
 Done	Tamamlandı
 Run again	Tekrar çalıştır
 For NVIDIA DLSS in Video > Upscaler and Video > Frame generation, on NVIDIA RTX graphics cards: downloads NVIDIA's DLSS libraries (66 MB) from NVIDIA's own repository on GitHub. They are NVIDIA's, under NVIDIA's licence, and not part of Savage Wind.	NVIDIA RTX ekran kartlarında Görüntü > Ölçekleyici ve Görüntü > Kare üretimi için NVIDIA'nın GitHub deposundan DLSS kütüphanelerini (66 MB) indirir. Bu dosyalar NVIDIA'ya aittir, NVIDIA lisansına tabidir ve Savage Wind'in parçası değildir.
+For NVIDIA DLSS in Video > Upscaler, on NVIDIA RTX graphics cards: downloads NVIDIA's DLSS library (59 MB) from NVIDIA's own repository on GitHub. It is NVIDIA's, under NVIDIA's licence, and not part of Savage Wind.	NVIDIA RTX ekran kartlarında Görüntü > Ölçekleyici altındaki NVIDIA DLSS için: NVIDIA'nın DLSS kitaplığını (59 MB) NVIDIA'nın kendi GitHub deposundan indirir. NVIDIA'ya aittir, NVIDIA lisansı altındadır ve Savage Wind'in parçası değildir.
 Download NVIDIA DLSS	NVIDIA DLSS'i İndir
 Downloading NVIDIA DLSS	NVIDIA DLSS İndiriliyor
 Downloading NVIDIA DLSS...	NVIDIA DLSS indiriliyor...
@@ -759,6 +765,8 @@ Vibrate the controller during play.	Oyun sırasında kontrolcüyü titretir.
 Rumble strength	Titreşim gücü
 100% is the game's own.	100% ise oyunun kendi ayarıdır.
 Free camera with both sticks	İki çubukla serbest kamera
+Allow Controller in background	Arka planda kontrolcüye izin ver
+Allow Controller use when the game is in the background	Oyun arka plandayken kontrolcü kullanımına izin verir
 Controller camera speed	Kontrolcü kamera hızı
 The right stick turns the camera faster than the game allows, at the two speeds below.	Sağ çubuk kamerayı oyunun normal hızından daha hızlı döndürür (aşağıdaki iki hızda).
 Left and right speed	Sağ ve sol hızı
@@ -859,7 +867,11 @@ Depth of field	Alan derinliği
 Blurs the far distance. Off: sharp out to the horizon.	Uzak mesafeyi bulanıklaştırır. Kapalı: ufka kadar keskin.
 Map zoom blur	Harita yakınlaştırma bulanıklığı
 Blurs the map for a moment when it opens and after each zoom. Off: sharp straight away.	Harita açıldığında ve her yakınlaştırmadan sonra kısa süreliğine bulanıklaştırır. Kapalı: anında keskin.
-Sets the draw distance, shadows, upscaler, anti-aliasing, texture filtering and the Advanced options at once. Potato: for weak PCs (nearer, smaller shadows, FSR 1, the effects off). Original: as on the console. High and Savage: further and sharper, for faster PCs. Console RT, High RT and Savage RT: the same with ray tracing, on graphics cards that have it (from the next start).	Çizim mesafesi, gölgeler, ölçekleyici, kenar yumuşatma, doku filtreleme ve Gelişmiş ayarları tek seferde ayarlar. Patates: zayıf PC'ler için (daha yakın, daha küçük gölgeler, FSR 1, efektler kapalı). Orijinal: konsoldaki gibi. Yüksek ve Savage: hızlı PC'ler için daha uzak ve daha keskin. Konsol RT, Yüksek RT ve Savage RT: destekleyen ekran kartlarında ışın izlemeli sürüm (sonraki başlatmada geçerli).
+Sets the draw distance, shadows, upscaler, anti-aliasing, texture filtering and the Advanced options at once. Potato: for weak PCs (nearer, smaller shadows, FSR 1, the effects off). Original: as on the console. High and Savage: further and sharper, for faster PCs. Console RT, High RT and Savage RT: the same with ray tracing, on graphics cards that have it; heavy.	Çizim mesafesi, gölgeler, ölçekleyici, kenar yumuşatma, doku filtreleme ve Gelişmiş ayarları tek seferde belirler. Patates: zayıf bilgisayarlar için (yakın, küçük gölgeler, FSR 1, efektler kapalı). Orijinal: konsol ayarları. Yüksek ve Vahşi: güçlü bilgisayarlar için daha uzak ve keskin. Konsol RT, Yüksek RT ve Vahşi RT: destekleyen ekran kartlarında ışın izlemeli sürümüdür; ağırdır.
+Potato: for weak PCs. Original: as on the console. High and Savage: further and sharper. RT: set on the start screen.	Patates: zayıf bilgisayarlar için. Orijinal: konsoldaki gibi. Yüksek ve Vahşi: daha uzak ve keskin. RT: başlangıç ekranından ayarlanır.
+Ray tracing is changed on the Savage Wind start screen, with the game closed.	Işın izleme, oyun kapalıyken Savage Wind başlangıç ekranından değiştirilir.
+Ray tracing is on: it lowers the frame rate. Too slow? Turn it off on the Savage Wind start screen.	Işın izleme açık: kare hızını düşürür. Çok mu yavaş? Savage Wind başlangıç ekranından kapatın.
+Ray tracing is heavy: on many graphics cards it costs a lot of frame rate, around half on mid-range ones. If the game runs too slowly, turn it off here or pick a preset without RT.	Işın izleme ağırdır: çoğu ekran kartında kare hızını ciddi oranda, orta seviye kartlarda yaklaşık yarı yarıya düşürür. Oyun yavaş çalışıyorsa buradan kapatın veya RT olmayan bir hazır ayar seçin.
 Advanced	Gelişmiş
 The glow around bright light: the sun, fire, glowing eyes. Off: a little faster, a flatter image.	Parlak ışıkların etrafındaki hale: güneş, ateş, parlayan gözler. Kapalı: biraz daha hızlı, daha düz görüntü.
 The game blurs the far distance a little. Off: sharp out to the horizon, a little faster.	Oyun uzak mesafeyi hafifçe bulanıklaştırır. Kapalı: ufka kadar keskin, biraz daha hızlı.
@@ -1171,7 +1183,7 @@ About mods	Modlar hakkında
 Mods are made by other people, not by Savage Wind. We don't check, test or support them, and we aren't responsible for what they do, including if they break the game or your saves. Back up your saves before trying one, and turn mods off before reporting a bug: a report of a bug a mod causes is closed right away. Savage Wind releases never include mods; in the future we may suggest some we've found to play well with Savage Wind.	Modlar Savage Wind tarafından değil, başka kişiler tarafından yapılır. Bunları incelemiyor, test etmiyor veya desteklemiyoruz; oyunu ya da kayıtlarınızı bozmaları dahil yol açtıkları sorunlardan sorumlu değiliz. Bir modu denemeden önce kayıtlarınızı yedekleyin ve hata bildirmeden önce modları kapatın: bir modun yol açtığı hata bildirimleri doğrudan kapatılır. Savage Wind sürümleri asla mod içermez; gelecekte Savage Wind ile uyumlu çalışan bazı modları önerebiliriz.
 Console	Konsol
 Stamina drain	Dayanıklılık tüketimi
-How fast stamina drains. 100% is the game's own.	Dayanıklılığın ne kadar hızlı tükendiği. %100 oyunun kendi ayarıdır.
+How fast stamina drains. 100% is the game's own.	Dayanıklılığın ne kadar hızlı tükendiği. 100% ise oyunun kendi ayarıdır.
 Remember menu position	Menü konumunu hatırla
 Keep the selected option and scroll position when reopening this F1 overlay.	Bu F1 arayüzü yeniden açıldığında seçili seçeneği ve kaydırma konumunu korur.
 Dynamic HUD	Dinamik HUD
@@ -1185,13 +1197,13 @@ Grass distance	Çimen mesafesi
 Estimated VRAM: %d / %d MB (%d%%)	Tahmini VRAM: %d / %d MB (%d%%)
 Estimated VRAM: ~%d MB	Tahmini VRAM: ~%d MB
 Near or above available video memory; lower Shadow resolution or Render scale if performance drops.	Kullanılabilir ekran kartı belleğine yakın veya üzerinde; performans düşerse Gölge çözünürlüğünü veya İşleme ölçeğini düşürün.
-How much glow around bright objects is kept. 100% is the game's own bloom; above it, stronger; 0% removes it.	Parlak nesnelerin çevresindeki ışıltı miktarı. %100 oyunun kendi parlamasıdır; üzeri daha güçlüdür; %0 tamamen kaldırır.
+How much glow around bright objects is kept. 100% is the game's own bloom; above it, stronger; 0% removes it.	Parlak nesnelerin çevresindeki ışıltı miktarı. 100% ise oyunun kendi parlamasıdır; üzeri daha güçlüdür; 0% renk parlamasını kaldırır.
 Sharpens textures by biasing mipmap levels. Sharp (-0.5), Sharper (-1.0), Ultra (-1.5).	Mipmap düzeylerini kaydırarak dokuları keskinleştirir. Keskin (-0.5), Daha Keskin (-1.0), Ultra (-1.5).
 Pulls forward mipmap levels on 3D textures for increased clarity on surfaces and distant objects. Sharp uses a -0.5 bias, Sharper uses -1.0, and Ultra uses -1.5.	Yüzeylerde ve uzak nesnelerde daha fazla netlik için 3B dokulardaki mipmap düzeylerini öne çeker. Keskin -0.5, Daha Keskin -1.0, Ultra ise -1.5 sapma kullanır.
 How far out grass blades are drawn. High reaches about 2.45x independently of Draw distance.	Çimen yapraklarının ne kadar uzağa kadar çizileceği. Yüksek ayarı Çizim mesafesinden bağımsız olarak yaklaşık 2.45 katına ulaşır.
 How far out grass blades and ground cover are drawn. Follow draw distance matches Draw distance; High extends grass to about 2.45x without raising actor limits.	Çimen yaprakları ve yer örtüsünün ne kadar uzağa kadar çizileceği. Çizim mesafesini izle ayarı Çizim mesafesiyle eşleşir; Yüksek ayarı aktör sınırlarını artırmadan çimenleri yaklaşık 2.45 katına uzatır.
-How hazy the air is. Lower: clearer distances; above 100%: denser atmosphere. From the next start.	Havanın ne kadar puslu olduğu. Düşük: daha net uzak mesafeler; %100 üzeri: daha yoğun atmosfer. Sonraki başlatmada geçerli.
-How hazy the air is. Lower: clearer distances; above 100%: denser atmosphere. It takes effect the next time you start the game.	Havanın ne kadar puslu olduğu. Düşük: daha net uzak mesafeler; %100 üzeri: daha yoğun atmosfer. Oyunu bir sonraki başlatışınızda geçerli olur.
+How hazy the air is. Lower: clearer distances; above 100%: denser atmosphere. From the next start.	Havanın ne kadar sisli olduğu. Düşük: daha net uzaklık; 100%: üzeri daha yoğun atmosfer. Sonraki başlatmada geçerlidir.
+How hazy the air is. Lower: clearer distances; above 100%: denser atmosphere. It takes effect the next time you start the game.	Havanın ne kadar sisli olduğu. Düşük: daha net uzaklık; 100%: üzeri daha yoğun atmosfer. Oyunu bir sonraki başlatışınızda geçerli olur.
 Install SWMM+	SWMM+ Kur
 Open SWMM+	SWMM+ Aç
 Not installed	Yüklü değil
@@ -1233,6 +1245,11 @@ Savage Wind Configuration will download the latest SWMM+ from its GitHub page, i
 Downloading and installing. Savage Wind Configuration opens again when it's done.	İndiriliyor ve kuruluyor. Tamamlandığında Savage Wind Yapılandırması yeniden açılır.
 Check your internet connection and try again, or download SWMM+ from its page. swmm-install.log in the Savage Wind folder says what went wrong.	İnternet bağlantınızı kontrol edip tekrar deneyin veya SWMM+'ı sayfasından indirin. Savage Wind klasöründeki swmm-install.log dosyası sorunun nedenini gösterir.
 Download page	İndirme sayfası
+Old UI on	Eski arayüz açık
+Old UI off	Eski arayüz kapalı
+The game's own Options screen, with Savage Wind's settings as its pages, as in the first versions. It can look cluttered: we recommend the Savage Wind menu, it is easier to use. F1 still opens it.	İlk sürümlerdeki gibi, Savage Wind ayarlarını oyunun kendi Seçenekler ekranında sayfa olarak gösterir. Kalabalık görünebilir; kullanımı daha kolay olduğu için Savage Wind menüsünü öneririz. F1 menüyü yine açar.
+Use new UI	Yeni arayüzü kullan
+Use old UI	Eski arayüzü kullan
 Cheats on	Hileler açık
 Cheats off	Hileler kapalı
 The console's cheats (give, tp, time, bloodmoon) and the Cheats and Teleport tabs of the F1 menu, from the next Play. What they change is saved with your game.	Bir sonraki Oyna'dan itibaren konsol hilelerini (give, tp, time, bloodmoon) ve F1 menüsündeki Hileler ile Işınlan sekmelerini açar. Yaptıkları değişiklikler oyununuzla birlikte kaydedilir.
@@ -1511,15 +1528,14 @@ Uncap FPS and VSync	FPS sınırını ve VSync'i kapat
 Temporarily turns off Frame rate limit, VSync and Frame generation during measurement, then restores your settings afterwards.	Ölçüm sırasında Kare hızı sınırını, VSync'i ve Kare üretimini geçici olarak kapatır, ardından ayarlarınızı geri yükler.
 Start benchmark	Performans testini başlat
 Running...	Çalışıyor...
-Start	Başlat
 In world only	Yalnızca dünyada
 Runs the selected benchmark suite and returns Link cleanly to his starting position with full results.	Seçilen performans testi paketini çalıştırır ve tam sonuçlarla birlikte Link'i başlangıç konumuna geri döndürür.
 Benchmark cancelled.	Performans testi iptal edildi.
 Results	Sonuçlar
 Partial results (cancelled early):	Kısmi sonuçlar (erken iptal edildi):
 Avg FPS	Ort. FPS
-1% Low	%1 En Düşük
-0.1% Low	%0.1 En Düşük
+1% Low	1% Low (En Düşük)
+0.1% Low	0.1% Low (En Düşük)
 Hitches	Takılmalar
 Peak VRAM	Tepe VRAM
 Avg ms	Ort. ms
@@ -1568,12 +1584,22 @@ Link takes no damage from falling.	Link düşmekten hasar almaz.
 Fixed high LOD	Sabit yüksek LOD
 Keep high-detail models at distance instead of switching to simplified LODs.	Uzakta basitleştirilmiş LOD'lara geçmek yerine yüksek ayrıntılı modelleri korur.
 Game speed	Oyun hızı
-How fast the game runs in play. 100% is the game's own.	Oyunun oynanış hızı. %100 oyunun kendi hızıdır.
+How fast the game runs in play. 100% is the game's own.	Oyunun oynanış hızı. 100% ise oyunun kendi hızıdır.
 Dialogue text size	Diyalog metin boyutu
-Scales conversation and sign windows along with their text. 100% is the game's own.	Konuşma ve tabela pencerelerini metinleriyle birlikte ölçekler. %100 oyunun kendi boyutudur.
+Scales conversation and sign windows along with their text. 100% is the game's own.	Konuşma ve tabela pencerelerini metinleriyle birlikte ölçekler. 100% ise oyunun kendi boyutudur.
 Tone mapper	Ton eşleyici
 Filmic tone mapping and colour grade. Off: raw linear output without highlight compression.	Sinematik ton eşleme ve renk düzenleme. Kapalı: parlaklık sıkıştırması olmadan ham doğrusal çıkış.
 Light shafts	Işık huzmeleri
 Beams of sunlight through trees and openings. Off: no beams.	Ağaçlardan ve açıklıklardan süzülen güneş ışınları. Kapalı: ışık huzmesi yok.
 Lamp and torch light	Lamba ve meşale ışığı
 The light lamps, torches and fires cast around them. Off: the flames still glow, faster at night.	Lambaların, meşalelerin ve ateşlerin çevreye yaydığı ışık. Kapalı: alevler yine parlar, geceleri daha hızlı çalışır.
+Track achievements as you play, show unlock pop-ups, and grant their item rewards.	Oynarken başarımları takip eder, açılma bildirimlerini gösterir ve eşya ödüllerini verir.
+Achievements are turned off in Gameplay settings.	Başarımlar Oynanış ayarlarından kapatılmış.
+Runes no cooldown	Rünlerde bekleme süresi yok
+The Sheikah Slate's runes (the bombs and stasis) can be used again at once, with no recharge.	Sheikah Tableti'nin rünleri (bombalar ve durağanlık) dolum beklemeden anında yeniden kullanılabilir.
+Updates	Güncellemeler
+Stable	Kararlı
+Nightly	Gecelik (Nightly)
+Stable: the releases. Nightly: a test build made from every change, before it is in a release; it can have new bugs, and the bug reports from it help most. Going back to Stable offers the latest release.	Kararlı: resmi sürümler. Gecelik (Nightly): her değişiklikten sonra sürüm öncesi derlenen test yapısıdır; yeni hatalar içerebilir ve hata bildirimleri çok faydalıdır. Kararlı kanala dönmek en son sürümü sunar.
+Enemy HP on screen	Düşman canını ekranda göster
+Shows the exact HP of enemies you fight even without the Champion's Tunic.	Şampiyon Tuniği olmadan bile savaştığın düşmanların tam can puanını gösterir.

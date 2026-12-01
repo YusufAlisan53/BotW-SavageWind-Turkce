@@ -19,7 +19,8 @@ Bugüne kadar internette dolaşan çoğu *Breath of the Wild* Türkçe yaması; 
 | **Irk Lehçeleri & Mizah** | Düz, ruhsuz ve birbirinin aynısı diyaloglar; bozulan bulmacalar | **Gerudo dili korunmuş** (`Sav'otta / vai / voe / vaba` + doğru Türkçe ekler), **Goron `goro` ağzı**, **Ozan Kass'ın kafiyeli/ölçülü şarkıları**, **Kum Foku esprileri** (*"Almayan fok pişman olur!"*), **GSC♦ Gizli Kulüp** ve **`L...K` isim bulmacası** Türkçeye birebir uyarlı |
 | **Hitap (`Sen / Siz`) Disiplini** | Aynı paragrafta `sen` başlayıp `siz` biten diyaloglar | Her karakter ve görev günlüğünde baştan sona sabit hitap disiplini |
 | **Temizlik & Güvenilirlik** | Oyun içi menülerde reklam/grup artıkları (`Sinnerclown` vb.), bozuk kontrol etiketleri | **0 reklam, 0 QA hatası** (`27.745 / 27.745` satır otomatik etiket ve font denetiminden geçmiş) |
-| **Savage Wind PC Menüsü** | İngilizce kalır | **%100 Türkçe** (`1.687 / 1.687` başlatıcı ve oyun içi F1 ayar menüsü + resmi [PR #1396](https://github.com/Revivedx/SavageWindRecomp/pull/1396)) |
+| **Savage Wind PC Menüsü** | İngilizce kalır | **%100 Türkçe** (`1.713 / 1.713` — `0.7.0-beta.1 / nightly` uyumlu başlatıcı & F1 menüsü + resmi [PR #1396](https://github.com/Revivedx/SavageWindRecomp/pull/1396)) |
+| **Mod Yöneticisi Uyumu** | Eski elle dosya değiştirme / çakışma riski | **Savage Wind 0.7.0+ yerleşik Mod Yöneticisi (`mods/BotW-Turkce-Yama`)** ile tek tıkla Aç/Kapat & çakışma takibi |
 
 ---
 
@@ -37,7 +38,7 @@ Bugüne kadar internette dolaşan çoğu *Breath of the Wild* Türkçe yaması; 
 | **Faz 1** | Ana Hikaye, Ara Sahneler, Menüler, Görev Günlüğü, İpuçları (`DemoMsg`, `LayoutMsg`, `QuestMsg`, `ShoutMsg`, `StaticMsg`, `Tips`) | `5.111 / 5.111` | **%100,0** |
 | **Faz 2** | Tüm Silahlar, Zırhlar, Yemekler, Düşmanlar ve Hyrule Ansiklopedisi (`ActorType`) | `3.205 / 3.205` | **%100,0** |
 | **Faz 3** | Tüm Dünya NPC Diyalogları, Yan Görevler, Günlükler ve Mini Oyunlar (`EventFlowMsg` — `G01–G10`) | `19.425 / 19.425` | **%100,0** |
-| **İstemci** | Savage Wind PC Başlatıcı & Oyun İçi Ayarlar Menüsü (`lang/en.txt`, `lang/tr.txt`) | `1.687 / 1.687` | **%100,0** |
+| **İstemci** | Savage Wind PC Başlatıcı & Oyun İçi Ayarlar Menüsü (`0.7.0-beta.1 / nightly` — `lang/en.txt`, `lang/tr.txt`) | `1.713 / 1.713` | **%100,0** |
 
 ---
 
@@ -54,19 +55,19 @@ Bugüne kadar internette dolaşan çoğu *Breath of the Wild* Türkçe yaması; 
 
 ---
 
-## Kurulum (Savage Wind — Windows)
+## Kurulum (Savage Wind 0.7.0-beta.1+ — Windows)
 
 ### Yöntem 1: Hazır Sürüm Paketi ile Tek Tıkla Kurulum (Önerilen — En Kolay)
-1. Sağ menüdeki [**Releases (Sürümler)**](https://github.com/YusufAlisan53/BotW-SavageWind-Turkce/releases/latest) sayfasından güncel **`BotW-1.9.0-SavageWind-Turkce-v1.0.zip`** dosyasını indirin ve bir klasöre çıkarın.
+1. Sağ menüdeki [**Releases (Sürümler)**](https://github.com/YusufAlisan53/BotW-SavageWind-Turkce/releases/latest) sayfasından güncel **`BotW-1.9.0-SavageWind-Turkce-v1.1.0.zip`** dosyasını indirin ve bir klasöre çıkarın.
 2. İçindeki **`otomatik_kur.bat`** dosyasına çift tıklayın.
 3. `savagewind.exe` dosyasının bulunduğu **`Savage Wind`** klasörünü pencereye sürükleyip bırakın (veya yolunu yapıştırıp Enter'a basın).
-4. Script; Türkçe oyun yamasını (`turkce_yama\` — metin + Türkçe karakterli font + RSTB), Savage Wind PC menüsünü (`lang\`) ve `launch-flags.txt` ayarını otomatik olarak kurar.
-5. Savage Wind ayarlarında **Language → Text: English (EU)** (`text_language = EUen`) seçili olduğundan emin olup oyunu başlatın!
+4. Script; yamayı **Savage Wind 0.7.0+ Yerleşik Mod Yöneticisi** yapısına (`mods\BotW-Turkce-Yama\romfs\` — metin + Türkçe karakterli font + RSTB) kurar, `mods.txt` içinde otomatik etkinleştirir ve güncel `0.7.0-beta.1 / nightly` Türkçe PC menüsünü (`lang\`) yükler.
+5. **Savage Wind Configuration → Ayarlar > Modlar** altından modun açık olduğunu görebilir, **Dil > Metin: English (EU / EUen)** seçili olduğundan emin olup oyunu başlatabilirsiniz!
 
 ### Yöntem 2: Kaynak Depodan Yerel Derleme (Geliştiriciler İçin)
 1. Bu depoyu indirin (**Code → Download ZIP** veya `git clone`) ve bir klasöre çıkarın.
 2. **`kurulum.bat`** dosyasına çift tıklayıp `extracted\romfs` içeren **Savage Wind** klasör yolunu girin.
-3. `BotwTr.exe`, `metin/tr/` içindeki 1.059 JSON dosyasını kendi yasal `Bootup_EUen.pack` ve `RSTB` dosyalarınızdan yerel olarak derler ve `lang/` menü paketini kurar. *(Not: Türkçe karakterler `ğ, ı, İ, ş` için Yöntem 1'deki hazır pakette yer alan Türkçe font önerilir.)*
+3. `BotwTr.exe`, `metin/tr/` içindeki 1.059 JSON dosyasını kendi yasal `Bootup_EUen.pack` ve `RSTB` dosyalarınızdan yerel olarak derleyip `mods\BotW-Turkce-Yama\romfs\` içine kurar ve `lang/` menü paketini kopyalar. *(Not: Türkçe karakterler `ğ, ı, İ, ş` için Yöntem 1'deki hazır pakette yer alan hibrit Türkçe font önerilir.)*
 
 ### Yöntem 3: Yalnızca Savage Wind PC İstemci Menülerini Türkçe Yapmak
 * `lang\en.txt` ve `lang\tr.txt` dosyalarını `savagewind.ini` dosyasının yanındaki `lang\` klasörüne kopyalamanız yeterlidir.
