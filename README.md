@@ -89,4 +89,4 @@ Bugüne kadar internette dolaşan çoğu *Breath of the Wild* Türkçe yaması; 
   * X (Twitter): [x.com/benyudufbey](https://x.com/benyudufbey)
   * Instagram: [instagram.com/yusuftalisan](https://www.instagram.com/yusuftalisan/)
 
-*Bu projedeki özgün Türkçe çeviri metinleri ve `BotwTr` araç kodları **MIT Lisansı** ile paylaşılmaktadır. The Legend of Zelda: Breath of the Wild, Nintendo'nun tescilli markasıdır.*
+*Bu projedeki özgün Türkçe çeviri metinleri, sözlük ve rehberler **[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.tr)** (Atıf zorunlu, ticari kullanım/parayla satış yasak, türevler aynı lisansla ücretsiz paylaşılmalı), `BotwTr` araç kodları ise **MIT Lisansı** ile korunmaktadır. Ayrıntılar için [LICENSE](LICENSE) dosyasına bakın. The Legend of Zelda: Breath of the Wild, Nintendo'nun tescilli markasıdır.*
