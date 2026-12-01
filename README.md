@@ -3,7 +3,7 @@
 **The Legend of Zelda: Breath of the Wild** (*Switch 1.9.0 / Savage Wind PC Recomp*) için **sıfırdan**, hiçbir makine çevirisi yamasına yaslanmadan, tamamen edebi tutarlılık, karakter/ırk lehçeleri ve bit-düzeyinde mühendislik doğrulamasıyla hazırlanmış **%100 Türkçe yerelleştirme projesi** ve **Savage Wind PC istemcisi Türkçe dil paketi**.
 
 > **Yasal Uyarı / Legal Notice**
-> Bu depo (repository) Nintendo'ya ait hiçbir telifli ikili oyun dosyası (`.pack`, `.ssarc`, `.sbfarc`, `.srsizetable`, ROM/NSP, anahtar veya şifre çözücü) **barındırmaz**. Depoda yalnızca özgün Türkçe yerelleştirme verileri, açık kaynaklı `BotwTr` yama derleyicisi (MIT) ve Savage Wind PC istemcisi arayüz dil paketi bulunur. Oyunu Türkçe oynamak için kendi yasal oyun dosyalarınıza (`Savage Wind\extracted\romfs`) sahip olmanız gerekir.
+> Bu depo (repository) Nintendo'ya ait hiçbir telifli ikili oyun dosyası (`.pack`, `.ssarc`, `.sbfarc`, `.srsizetable`, ROM/NSP, anahtar veya şifre çözücü) **barındırmaz**. Depoda yalnızca özgün Türkçe yerelleştirme verileri, açık kaynaklı `BotwTr` yama derleyicisi (MIT) ve Savage Wind PC istemcisi arayüz dil paketi bulunur. Oyunu Türkçe oynamak için kendi yasal oyun kopyanıza (Switch v1.9.0) ve kurulu bir Savage Wind sürümüne sahip olmanız gerekir.
 
 ---
 
@@ -71,7 +71,7 @@ Bugüne kadar internette dolaşan çoğu *Breath of the Wild* Türkçe yaması; 
 
 ### Yöntem 3: Kaynak Depodan Yerel Derleme (Geliştiriciler İçin)
 1. Bu depoyu indirin (**Code → Download ZIP** veya `git clone`) ve bir klasöre çıkarın.
-2. **`kurulum.bat`** dosyasına çift tıklayıp `extracted\romfs` içeren **Savage Wind** klasör yolunu girin.
+2. **`kurulum.bat`** dosyasına çift tıklayıp açılan pencerede **`savagewind.exe`** dosyasını seçin.
 3. `BotwTr.exe`, `metin/tr/` içindeki 1.059 JSON dosyasını kendi yasal `Bootup_EUen.pack` ve `RSTB` dosyalarınızdan yerel olarak derleyip `mods\BotW-Turkce-Yama\romfs\` içine kurar ve `lang/` menü paketini kopyalar. *(Not: Türkçe karakterler `ğ, ı, İ, ş` için Yöntem 1'deki hazır pakette yer alan hibrit Türkçe font önerilir.)*
 
 ### Yöntem 4: Yalnızca Savage Wind İstemci Menülerini Türkçe Yapmak
