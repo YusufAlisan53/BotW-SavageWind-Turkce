@@ -4,7 +4,7 @@ title BotW 1.9.0 (Savage Wind 0.7.0+) - Kaynaktan Turkce Yama Kurulumu
 pushd "%~dp0"
 echo ======================================================================
 echo   The Legend of Zelda: Breath of the Wild (1.9.0 / Savage Wind 0.7.0+)
-echo                %%100 Turkce Yama Kurulum Araci (v1.1.0)
+echo                %%100 Turkce Yama Kurulum Araci (v1.2.0)
 echo               Turkce Yerellestirme: Yusuf Talha Alisan
 echo                 https://github.com/YusufAlisan53
 echo ======================================================================
