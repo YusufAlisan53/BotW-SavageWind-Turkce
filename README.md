@@ -55,7 +55,16 @@ Bugüne kadar internette dolaşan çoğu *Breath of the Wild* Türkçe yaması; 
 
 ---
 
-## Kurulum (Savage Wind 0.7.0-beta.1+ — Windows PC, Steam Deck, Linux, ROG Ally & Legion Go)
+## Kurulum ve Platform Uyumluluğu
+
+| Platform & Oyun Sürümü | Durum | İndirilecek Paket |
+| :--- | :---: | :--- |
+| **Savage Wind PC** (Windows, Steam Deck, Linux, ROG Ally, Legion Go — **v1.9.0**) | ✅ Tam Uyumlu | [**v1.1.0 (Latest)**](https://github.com/YusufAlisan53/BotW-SavageWind-Turkce/releases/latest) |
+| **Nintendo Switch** (Atmosphère / LayeredFS — **v1.9.0**) | 🧪 Deneysel | [**v1.1.0 (Latest)**](https://github.com/YusufAlisan53/BotW-SavageWind-Turkce/releases/latest) |
+| **Nintendo Switch / Emülatör** (**v1.6.0**) | 🧪 Test Sürümü | [**v1.1.0-switch160-test (Pre-release)**](https://github.com/YusufAlisan53/BotW-SavageWind-Turkce/releases) |
+| **Cemu (Wii U — v1.5.0)** | ❌ Uyumlu Değil | *Farklı (Big-Endian) Wii U mimarisi* |
+
+> **Önemli:** 1.9.0 ve 1.6.0 paketlerini birbirinin yerine **kurmayın** (RSTB sürümleri farklıdır). Her zaman kendi oyun sürümünüze ait paketi indirin.
 
 ### Yöntem 1: Windows PC, ROG Ally & Legion Go — Tek Tıkla Otomatik Kurulum (Önerilen)
 1. Sağ menüdeki [**Releases (Sürümler)**](https://github.com/YusufAlisan53/BotW-SavageWind-Turkce/releases/latest) sayfasından güncel **`BotW-1.9.0-SavageWind-Turkce-v1.1.0.zip`** dosyasını indirin ve bir klasöre çıkarın.
@@ -69,12 +78,18 @@ Bugüne kadar internette dolaşan çoğu *Breath of the Wild* Türkçe yaması; 
 2. Paketteki **`mods`** ve **`lang`** klasörlerini Savage Wind veri klasörünüzün içine kopyalayın (varsayılan: `~/.local/share/savagewind/`).
 3. **Savage Wind Configuration → Ayarlar > Modlar** altından **`BotW-Turkce-Yama`** modunu açın (ON), **Dil > Metin** ayarının **English (EU / EUen)** olduğundan emin olup oyunu başlatın!
 
-### Yöntem 3: Kaynak Depodan Yerel Derleme (Geliştiriciler İçin)
+### Yöntem 3: Nintendo Switch (Atmosphère / LayeredFS — Deneysel)
+> Kurulumdan önce mutlaka kayıt (**save**) yedeği alın.
+* **Oyun sürümünüz `v1.6.0` ise:** [Releases](https://github.com/YusufAlisan53/BotW-SavageWind-Turkce/releases) sayfasından **`BotW-1.6.0-Switch-Turkce-TEST.zip`** paketini indirin ve içindeki `atmosphere` klasörünü doğrudan Switch microSD kartının ana dizinine kopyalayın (`sdmc:/atmosphere/contents/01007EF00011E000/romfs/`).
+* **Oyun sürümünüz `v1.9.0` ise:** `BotW-1.9.0-SavageWind-Turkce-v1.1.0.zip` içindeki `mods\BotW-Turkce-Yama\romfs\` klasörünü SD kartta `sdmc:/atmosphere/contents/01007EF00011E000/romfs/` konumuna kopyalayın.
+* Switch sistem ayarlarında **Language: English** ve **Region: Europe** seçili olduğundan emin olup oyunu başlatın.
+
+### Yöntem 4: Kaynak Depodan Yerel Derleme (Geliştiriciler İçin)
 1. Bu depoyu indirin (**Code → Download ZIP** veya `git clone`) ve bir klasöre çıkarın.
 2. **`kurulum.bat`** dosyasına çift tıklayıp açılan pencerede **`savagewind.exe`** dosyasını seçin.
 3. `BotwTr.exe`, `metin/tr/` içindeki 1.059 JSON dosyasını kendi yasal `Bootup_EUen.pack` ve `RSTB` dosyalarınızdan yerel olarak derleyip `mods\BotW-Turkce-Yama\romfs\` içine kurar ve `lang/` menü paketini kopyalar. *(Not: Türkçe karakterler `ğ, ı, İ, ş` için Yöntem 1'deki hazır pakette yer alan hibrit Türkçe font önerilir.)*
 
-### Yöntem 4: Yalnızca Savage Wind İstemci Menülerini Türkçe Yapmak
+### Yöntem 5: Yalnızca Savage Wind İstemci Menülerini Türkçe Yapmak
 * `lang\en.txt` ve `lang\tr.txt` dosyalarını `savagewind.ini` dosyasının yanındaki `lang\` klasörüne kopyalamanız yeterlidir.
 
 ---
