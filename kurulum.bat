@@ -1,7 +1,7 @@
 @echo off
-setlocal EnableDelayedExpansion
+setlocal
 title BotW 1.9.0 (Savage Wind 0.7.0+) - Kaynaktan Turkce Yama Kurulumu
-
+pushd "%~dp0"
 echo ======================================================================
 echo   The Legend of Zelda: Breath of the Wild (1.9.0 / Savage Wind 0.7.0+)
 echo                %%100 Turkce Yama Kurulum Araci (v1.1.0)
@@ -11,57 +11,7 @@ echo ======================================================================
 echo.
 echo Acilan pencerede savagewind.exe dosyasini secin...
 echo.
-
-set "SWDIR="
-for /f "usebackq delims=" %%I in (`powershell -NoProfile -STA -Command "Add-Type -AssemblyName System.Windows.Forms; $d = New-Object System.Windows.Forms.OpenFileDialog; $d.Title = 'savagewind.exe dosyasini secin'; $d.Filter = 'Savage Wind (savagewind.exe)|savagewind.exe|Tum Dosyalar (*.*)|*.*'; if ($d.ShowDialog() -eq [System.Windows.Forms.DialogResult]::OK) { Split-Path -Parent $d.FileName }"`) do set "SWDIR=%%I"
-
-if "%SWDIR%"=="" (
-    echo [IPTAL] Klasor secilmedi. Kurulum iptal edildi.
-    pause
-    exit /b 1
-)
-
-if not exist "%SWDIR%\extracted\romfs\Pack\Bootup_EUen.pack" (
-    echo [HATA] "%SWDIR%\extracted\romfs\Pack\Bootup_EUen.pack" bulunamadi!
-    echo Lutfen once Savage Wind icinden oyun dosyalarini cikardiginizdan emin olun.
-    pause
-    exit /b 1
-)
-
-set "SCRIPTDIR=%~dp0"
-set "MODROMFS=%SWDIR%\mods\BotW-Turkce-Yama\romfs"
-if not exist "%MODROMFS%" mkdir "%MODROMFS%"
-if not exist "%SWDIR%\lang" mkdir "%SWDIR%\lang"
-
-echo [1/3] Savage Wind PC istemci menuleri kopyalaniyor...
-copy /Y "%SCRIPTDIR%lang\en.txt" "%SWDIR%\lang\en.txt" >nul
-copy /Y "%SCRIPTDIR%lang\tr.txt" "%SWDIR%\lang\tr.txt" >nul
-
-echo [2/3] Oyun metinleri kendi romfs dosyalarinizdan yerel olarak derleniyor...
-"%SCRIPTDIR%araclar\bin\BotwTr.exe" build "%SWDIR%\extracted\romfs\Pack\Bootup_EUen.pack" "%SCRIPTDIR%metin\tr" "%MODROMFS%" --rstb "%SWDIR%\extracted\romfs\System\Resource\ResourceSizeTable.product.srsizetable"
-if errorlevel 1 (
-    echo [HATA] Yama derlenirken bir sorun olustu.
-    pause
-    exit /b 1
-)
-
-echo [3/3] Savage Wind Mod Yoneticisi (mods.txt) etkinlestiriliyor...
-if not exist "%SWDIR%\mods.txt" (
-    (
-        echo # Format: 1 ^<id^> (enabled^) or 0 ^<id^> (disabled^), top = highest priority (#1^)
-        echo 1 BotW-Turkce-Yama
-    ) > "%SWDIR%\mods.txt"
-) else (
-    findstr /C:"BotW-Turkce-Yama" "%SWDIR%\mods.txt" >nul
-    if errorlevel 1 (
-        echo 1 BotW-Turkce-Yama>> "%SWDIR%\mods.txt"
-    )
-)
-
+powershell -NoProfile -STA -ExecutionPolicy Bypass -Command "Add-Type -AssemblyName System.Windows.Forms; $src = (Get-Location).Path; $d = New-Object System.Windows.Forms.OpenFileDialog; $d.Title = 'savagewind.exe dosyasini secin'; $d.Filter = 'Savage Wind (savagewind.exe)|savagewind.exe|Tum Dosyalar (*.*)|*.*'; if ($d.ShowDialog() -ne [System.Windows.Forms.DialogResult]::OK) { Write-Host '[IPTAL] Klasor secilmedi. Kurulum iptal edildi.'; exit 1 } $sw = Split-Path -Parent $d.FileName; $extRomfs = Join-Path $sw 'extracted\romfs'; $euPack = Join-Path $extRomfs 'Pack\Bootup_EUen.pack'; $usPack = Join-Path $extRomfs 'Pack\Bootup_USen.pack'; $rstb = Join-Path $extRomfs 'System\Resource\ResourceSizeTable.product.srsizetable'; if (-not (Test-Path $euPack)) { Write-Host ('[HATA] Bootup_EUen.pack bulunamadi: ' + $euPack); Write-Host 'Once Savage Wind icinden oyun dosyalarini cikarin.'; exit 1 } $modRomfs = Join-Path $sw 'mods\BotW-Turkce-Yama\romfs'; $langDir = Join-Path $sw 'lang'; New-Item -ItemType Directory -Force -Path $modRomfs, $langDir | Out-Null; Write-Host '[1/3] Savage Wind PC istemci menuleri kopyalaniyor...'; Copy-Item -Path (Join-Path $src 'lang\en.txt') -Destination (Join-Path $langDir 'en.txt') -Force; Copy-Item -Path (Join-Path $src 'lang\tr.txt') -Destination (Join-Path $langDir 'tr.txt') -Force; Write-Host '[2/3] Oyun metinleri yerel olarak derleniyor (EUen + USen)...'; $botwtr = Join-Path $src 'araclar\bin\BotwTr.exe'; $trDir = Join-Path $src 'metin\tr'; & $botwtr build $euPack $trDir $modRomfs --rstb $rstb; if ($LASTEXITCODE -ne 0) { Write-Host '[HATA] EUen derleme hatasi.'; exit 1 } if (Test-Path $usPack) { & $botwtr build $usPack $trDir $modRomfs --rstb $rstb; } $sysDir = Join-Path $modRomfs 'System'; if (Test-Path $sysDir) { Remove-Item $sysDir -Recurse -Force } Write-Host '[3/3] Savage Wind Mod Yoneticisi (mods.txt) etkinlestiriliyor...'; $modsTxt = Join-Path $sw 'mods.txt'; $utf8NoBom = New-Object System.Text.UTF8Encoding($false); if (-not (Test-Path $modsTxt)) {   $lines = @('# Format: 1 <id> (enabled) or 0 <id> (disabled), top = highest priority (#1)', '1 BotW-Turkce-Yama'); } else {   $raw = [System.IO.File]::ReadAllText($modsTxt, $utf8NoBom);   $lines = @($raw -split '\r?\n');   while ($lines.Count -gt 0 -and $lines[$lines.Count - 1] -eq '') { $lines = @($lines[0..($lines.Count - 2)]) }   $found = $false;   for ($i = 0; $i -lt $lines.Count; $i++) {     if ($lines[$i] -match '^\s*[01]\s+BotW-Turkce-Yama\s*$') { $lines[$i] = '1 BotW-Turkce-Yama'; $found = $true; break }   }   if (-not $found) { $lines += '1 BotW-Turkce-Yama' } } [System.IO.File]::WriteAllText($modsTxt, (($lines -join [Environment]::NewLine) + [Environment]::NewLine), $utf8NoBom); Write-Host ''; Write-Host '======================================================================'; Write-Host '  KURULUM BASARIYLA TAMAMLANDI!'; Write-Host ('  - Mod klasoru : ' + $modRomfs); Write-Host '  - Dil destegi : EUen + USen hazir (ek dil ayari gerekmez!)'; Write-Host '======================================================================';"
+popd
 echo.
-echo ======================================================================
-echo   KURULUM BASARIYLA TAMAMLANDI!
-echo   - Mod klasoru : %MODROMFS%
-echo   - Dil ayari   : Dil ^> Metin: English (EU / EUen^) secili olsun.
-echo ======================================================================
 pause
