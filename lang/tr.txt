@@ -19,6 +19,7 @@ Cancelled: %s unchanged.	İptal edildi: %s değişmedi.
 Nothing pressed: %s unchanged.	Hiçbir tuşa basılmadı: %s değişmedi.
 A and B swapped, with the actions on them.	A ve B tuşları, üzerlerindeki eylemlerle birlikte yer değiştirildi.
 Restart the game to update the HUD buttons.	HUD düğmelerini güncellemek için oyunu yeniden başlatın.
+Controller	Kontrolcü
 Keyboard	Klavye
 Tilt the stick	Çubuğu eğin
 Left stick	Sol çubuk
@@ -46,6 +47,7 @@ Game files ready.	Oyun dosyaları hazır.
 %d font file(s) imported, %d not recognized. Used from the next game start.	%d yazı tipi dosyası içe aktarıldı, %d tanınmadı. Sonraki açılıştan itibaren kullanılır.
 %d font file(s) imported. Used from the next game start.	%d yazı tipi dosyası içe aktarıldı. Sonraki açılıştan itibaren kullanılır.
 Imported fonts removed: the substitute font is used.	İçe aktarılan yazı tipleri kaldırıldı: yedek yazı tipi kullanılıyor.
+OK	Tamam
 Game files	Oyun dosyaları
 Show in Explorer	Gezgin'de Göster
 Open folder	Klasörü aç
@@ -97,6 +99,7 @@ Setting up the game files	Oyun dosyaları kuruluyor
 This only needs to be done once and may take a while.	Bu işlem yalnızca bir kez yapılır ve biraz sürebilir.
 Setting up the game files...	Oyun dosyaları kuruluyor...
 Set up the game files to play.	Oynamak için oyun dosyalarını kurun.
+Version %s	Sürüm %s
 Off	Kapalı
 On	Açık
 Display	Ekran
@@ -105,6 +108,7 @@ Fills the screen. Also: F11, Alt+Enter or Cmd+Ctrl+F.	Ekranı doldurur. Ayrıca:
 Full	Tam
 Performance overlay	Performans göstergesi
 FPS: the frame rate and frame time. Full: also CPU, memory and GPU load and temperatures, a frame time graph and Link's coordinates. F10 switches between them while you play.	FPS: kare hızı ve kare süresi. Tam: ayrıca CPU, bellek ve GPU yükü ile sıcaklıkları, kare süresi grafiği ve Link'in koordinatları. Oynarken F10 ile geçiş yapabilirsiniz.
+Rendering	Görüntü İşleme
 Upscaler	Ölçekleyici
 Window size	Pencere boyutu
 native	doğal
@@ -125,6 +129,7 @@ Haze	Pus / Sis
 Original	Orijinal
 High	Yüksek
 How far out grass, trees, rocks, buildings and enemies appear. Higher costs more CPU and GPU time. Potato: nearer than on the console, for weak PCs.	Çimenlerin, ağaçların, kayaların, binaların ve düşmanların ne kadar uzaktan göründüğü. Yüksek ayar daha fazla CPU ve GPU gücü ister. Patates: zayıf bilgisayarlar için konsoldan daha yakın.
+Potato	Patates
 How much the camera shows in play. Cutscenes keep their own.	Oynanışta kameranın ne kadar alan gösterdiği. Ara sahneler kendi açısını korur.
 How much of the world the camera shows in play: 100% is the game's own. Cutscenes and conversations keep theirs.	Oynanışta kameranın dünyadan ne kadarını gösterdiği: 100% ise oyunun kendi ayarıdır. Ara sahneler ve konuşmalar kendi açısını korur.
 The size of the game's window, or of the screen in fullscreen. Only the sizes your display can show: its own first, then grouped by shape. Any shape other than 16:9 is filled with Fill wide screens on; off, it keeps 16:9 with bars.\n\nYour display: %d x %d.	Oyun penceresinin veya tam ekranda ekranın boyutu. Yalnızca ekranınızın desteklediği boyutlar gösterilir: önce kendi çözünürlüğü, sonra oranına göre gruplanır. 16:9 dışındaki oranlar Geniş ekranları doldur açıksa doldurulur; kapalıysa 16:9 ve şeritli kalır.\n\nEkranınız: %d x %d.
@@ -201,6 +206,7 @@ Language	Dil
 \n\nApplies the next time the game starts: Restart now below, or Quit > Start screen, then Play.	\n\nOyunun sonraki açılışında geçerli olur: aşağıdan Şimdi yeniden başlat'a basın veya Çıkış > Başlangıç ekranı > Oyna yapın.
 The language of the game's texts and of these menus. Auto: your system's language (English if the game doesn't have it).%s	Oyun metinlerinin ve bu menülerin dili. Otomatik: sisteminizin dili (oyunda yoksa İngilizce).%s
 The language the characters speak. Same as text: the voices the game picks for the text language (Japanese for Korean and Chinese, English for the other languages it has no voices for). Any other: those voices with any text language.%s	Karakterlerin konuştuğu dil. Metinle aynı: metin dili için oyunun seçtiği sesler (Korece ve Çince için Japonca, seslendirmesi olmayan diğer diller için İngilizce). Diğerleri: seçtiğiniz seslendirme her metin diliyle çalışır.%s
+Text	Metin
 Voices	Seslendirme
 Restart now	Şimdi yeniden başlat
 Starts the game again with these languages. Progress since your last save is lost.	Oyunu bu dillerle yeniden başlatır. Son kaydınızdan sonraki ilerleme kaybolur.
@@ -259,6 +265,7 @@ Switch tabs:  L / R  (Q / E)        Back:  B  (Esc)	Sekme değiştir:  L / R  (Q
 Fullscreen:  F11 / Alt+Enter	Tam ekran:  F11 / Alt+Enter
 game %.0f%%	oyun %.0f%%
 game %.1f GB	oyun %.1f GB
+max %.1f ms	maks. %.1f ms
 GPU: no NVML / sysfs data	GPU: NVML / sysfs verisi yok
 Enter your name	Adınızı girin
 Enter  confirm      Esc  cancel      (%d / %d)	Enter  onayla      Esc  iptal      (%d / %d)
@@ -333,6 +340,8 @@ Imported saves: %s	İçe aktarılan kayıtlar: %s
 Close Savage Wind and rename one of these folders to save to recover it. These folders have been kept.	Kurtarmak için Savage Wind'i kapatın ve bu klasörlerden birinin adını save yapın. Bu klasörler korundu.
 Savage Wind is running in a game	Savage Wind şu an oyunda çalışıyor
 Close the game first, then try again.	Önce oyunu kapatın, sonra tekrar deneyin.
+Video	Görüntü
+Audio	Ses
 Enter text	Metin girin
 Space	Boşluk
 A  type      B  delete      Start / +  OK      (%d / %d)	A  yaz      B  sil      Start / +  Tamam      (%d / %d)
@@ -358,6 +367,8 @@ English	İngilizce
 French	Fransızca
 Left stick press	Sol çubuk basma
 Right stick press	Sağ çubuk basma
+Plus	Artı
+Minus	Eksi
 D-pad Left	D-pad Sol
 D-pad Up	D-pad Yukarı
 D-pad Right	D-pad Sağ
@@ -368,6 +379,7 @@ Right paddle 1	Sağ arka düğme 1
 Left paddle 1	Sol arka düğme 1
 Right paddle 2	Sağ arka düğme 2
 Left paddle 2	Sol arka düğme 2
+Touchpad	Dokunmatik Yüzey
 Misc 2	Diğer 2
 Misc 3	Diğer 3
 Misc 4	Diğer 4
@@ -377,6 +389,10 @@ View	Görünüm
 LS (press)	LS (basma)
 RS (press)	RS (basma)
 Share	Paylaş
+Paddle P1	Pedal P1
+Paddle P3	Pedal P3
+Paddle P2	Pedal P2
+Paddle P4	Pedal P4
 Cross	Çarpı
 Circle	Yuvarlak
 Square	Kare
@@ -448,6 +464,11 @@ Correction strength	Düzeltme gücü
 How strongly Colour vision shifts the colours. Lower it if the picture looks too changed.	Renk görmenin renkleri ne kadar güçlü kaydırdığı. Görüntü fazla değişmiş görünüyorsa düşürün.
 Weapon wear	Silah aşınması
 How fast weapons, bows and shields wear out. Fairy: never. Hylian: the game's own.	Silah, yay ve kalkanların ne kadar hızlı aşındığı. Peri: asla kırılmaz. Hylian: oyunun kendi ayarı.
+Fairy	Peri
+Hero	Kahraman
+Master	Usta
+Legend	Efsane
+Dude, are you ok?	Dostum, iyi misin?
 Infinite arrows	Sınırsız ok
 Shooting a bow uses up no arrows. You still need one to shoot.	Yayla atış yapmak ok harcamaz. Atmak için yine de en az bir ok gerekir.
 Cooking great success	Yemeklerde daima büyük başarı
@@ -518,6 +539,7 @@ Game code built for another CPU	Oyun kodu başka bir işlemci için derlenmiş
 The game code was built for another kind of CPU	Oyun kodu farklı bir işlemci türü için derlenmiş
 This PC's CPU needs the game code built for it: choose Set up game files to build it again from your copy of the game. This takes a few minutes.	Bu bilgisayarın işlemcisi için oyun kodunun yeniden derlenmesi gerekiyor: Oyun dosyalarını kur seçeneğini seçin. Bu işlem birkaç dakika sürer.
 Game code: compatible mode (this CPU has no AVX2 / FMA), slower	Oyun kodu: uyumlu mod (bu işlemcide AVX2 / FMA yok), daha yavaş
+Savage Wind Configuration	Savage Wind Yapılandırması
 Welcome to Savage Wind	Savage Wind'e Hoş Geldiniz
 Savage Wind needs your own copy of the game, version %s. Choose the folder with its extracted files and set them up: the game starts when it's done.	Savage Wind, oyunun %s sürümündeki kendi kopyanızı gerektirir. Ayıklanmış dosyaların bulunduğu klasörü seçip kurun: işlem bitince oyun başlar.
 Sets the game files up again from the folder chosen above, in place of Savage Wind's copy. With no folder chosen, builds the game code again from Savage Wind's copy. Saves and settings are kept.	Yukarıda seçilen klasörden oyun dosyalarını Savage Wind kopyasının yerine yeniden kurar. Klasör seçilmezse oyun kodunu mevcut kopyadan yeniden derler. Kayıtlar ve ayarlar korunur.
@@ -571,6 +593,7 @@ Precompiling shaders	Gölgelendiriciler ön derleniyor
 %d shaders, %s	%d gölgelendirici, %s
 Shadow resolution	Gölge çözünürlüğü
 Console (896)	Konsol (896)
+Potato (448)	Patates (448)
 High (2048)	Yüksek (2048)
 Ultra (4096)	Ultra (4096)
 Sharper sun shadows. Savage can cut the frame rate to a third in forests, even on a fast GPU.	Daha keskin güneş gölgeleri. Savage ayarı güçlü bir GPU'da bile ormanlarda kare hızını üçte birine düşürebilir.
@@ -596,6 +619,7 @@ Presets, exposure, contrast, saturation and LUTs.	Hazır profiller, pozlama, kon
 Colour preset	Renk profili
 Ready-made looks. Natural: the game's own colours.	Hazır görünümler. Doğal: oyunun kendi renkleri.
 Natural	Doğal
+Warm	Sıcak
 Cool	Soğuk
 Vivid	Canlı
 Cinematic	Sinematik
@@ -706,6 +730,11 @@ Cycle accelerate	Motosiklet gaz
 Cycle brake	Motosiklet fren
 Cycle jump	Motosiklet zıpla
 Guard / lock on	Savunma / kilitle
+Actions the game asks for (also in the log)	Oyunun istediği eylemler (günlükte de yer alır)
+press something	bir tuşa basın
+%2d  %s   pressed x%u   held x%u%s	%2d  %s   basıldı x%u   basılı x%u%s
+   [HELD]	   [BASILI]
+  (held)	  (basılı)
 Press a key or button...	Bir tuşa veya düğmeye basın...
 Key bindings	Tuş atamaları
 Which key, mouse button or controller button does what.	Hangi klavye, fare veya kontrolcü düğmesinin ne yapacağı.
@@ -717,6 +746,7 @@ Reset controller to defaults	Kontrolcüyü varsayılana sıfırla
 Reset keyboard to defaults	Klavyeyi varsayılana sıfırla
 Swap A and B (Xbox: A confirms)	A ve B'yi yer değiştir (Xbox: A onaylar)
 Keyboard/Mouse	Klavye/Fare
+Stick	Çubuk
 Move forward	İleri git
 Move back	Geri git
 Move left	Sola git
