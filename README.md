@@ -18,7 +18,7 @@ Bugüne kadar internette dolaşan çoğu *Breath of the Wild* Türkçe yaması; 
 | **Terim & İmla Bütünlüğü** | Aynı oyunda `Kutsal Canavar / İlahi Canavar`, `Paraşüt / Planör`, `Hylian'lar / Hylianlar` karmaşası | **%99,9 Tutarlılık:** `516/516` *İlahi Canavar*, `135/135` *Sheikah Tableti*, `112/112` *Dayanıklılık*, `46/46` *Usta Kılıç*, `35/35` *Elektrik Oku*, `0` ırk kesme hatası |
 | **Irk Lehçeleri & Mizah** | Düz, ruhsuz ve birbirinin aynısı diyaloglar; bozulan bulmacalar | **Gerudo dili korunmuş** (`Sav'otta / vai / voe / vaba` + doğru Türkçe ekler), **Goron `goro` ağzı**, **Ozan Kass'ın kafiyeli/ölçülü şarkıları**, **Kum Foku esprileri** (*"Almayan fok pişman olur!"*), **GSC♦ Gizli Kulüp** ve **`L...K` isim bulmacası** Türkçeye birebir uyarlı |
 | **Hitap (`Sen / Siz`) Disiplini** | Aynı paragrafta `sen` başlayıp `siz` biten diyaloglar | Her karakter ve görev günlüğünde baştan sona sabit hitap disiplini |
-| **Temizlik & Güvenilirlik** | Oyun içi menülerde reklam/grup artıkları (`Sinnerclown` vb.), bozuk kontrol etiketleri | **0 reklam, 0 QA hatası, 0 uyarı** (`27.755 / 27.755` satır otomatik etiket ve font denetiminden geçmiş) |
+| **Temizlik & Güvenilirlik** | Oyun içi menülerde reklam/imza artıkları, bozuk kontrol etiketleri | **0 reklam, 0 QA hatası, 0 uyarı** (`27.755 / 27.755` satır otomatik etiket ve font denetiminden geçmiş) |
 | **Savage Wind PC Menüsü** | İngilizce kalır | **%100 Türkçe** (`1.716 / 1.716` — `0.7.0-beta.1 / nightly` uyumlu başlatıcı & F1 menüsü + resmi [PR #1396](https://github.com/Revivedx/SavageWindRecomp/pull/1396)) |
 | **Mod Yöneticisi Uyumu** | Eski elle dosya değiştirme / RSTB çakışma riski | **Savage Wind 0.7.0+ yerleşik Mod Yöneticisi (`mods/BotW-Turkce-Yama`)** — RSTB'ye dokunmaz, diğer modlarla sıfır çakışma |
 
@@ -102,7 +102,7 @@ Bugüne kadar internette dolaşan çoğu *Breath of the Wild* Türkçe yaması; 
 ---
 
 ## Depo Yapısı
-* `metin/tr/` — 1.059 dosyalık %100 Türkçe yerelleştirme veritabanı (açık, okunabilir JSON)
+* `metin/tr/` — 1.060 dosyalık %100 Türkçe yerelleştirme veritabanı (açık, okunabilir JSON)
 * `sozluk/` — Ortak terminoloji sözlüğü (`glossary.json`) ve Faz 1–2–3 üslup/lehçe rehberleri
 * `lang/` — Savage Wind PC istemcisi Türkçe dil paketi (`en.txt`, `tr.txt`)
 * `araclar/BotwTr/` — Açık kaynak .NET 10 / C# SARC + Yaz0 + MSBT + RSTB yama derleyici (`--ignore-missing` çoklu sürüm desteği) ve QA aracı
