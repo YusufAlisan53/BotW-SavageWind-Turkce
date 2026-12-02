@@ -84,10 +84,17 @@ Bugüne kadar internette dolaşan çoğu *Breath of the Wild* Türkçe yaması; 
 * **Oyun sürümünüz `v1.9.0` ise:** `BotW-1.9.0-SavageWind-PC-Turkce-v1.2.0.zip` içindeki `mods/BotW-Turkce-Yama/romfs/` klasörünü SD kartta `sdmc:/atmosphere/contents/01007EF00011E000/romfs/` konumuna kopyalayın.
 * Switch sistem ayarlarında dilin **English** olması yeterlidir (hem **Europe** hem **The Americas** otomatik desteklenir; `ResourceSizeTable` değiştirilmediği için diğer mod ve hilelerle çakışma yapmaz).
 
-### Yöntem 4: Kaynak Depodan Yerel Derleme (Geliştiriciler İçin)
+### Yöntem 4: Kaynak Depodan Yerel Derleme (Geliştiriciler İçin — 1.9.0 & 1.6.0)
 1. Bu depoyu indirin (**Code → Download ZIP** veya `git clone`) ve bir klasöre çıkarın.
-2. **`kurulum.bat`** dosyasına çift tıklayıp açılan pencerede **`savagewind.exe`** dosyasını seçin.
-3. `BotwTr.exe`, `metin/tr/` içindeki 1.060 JSON dosyasını kendi yasal `Bootup_EUen.pack` / `Bootup_USen.pack` dosyalarınızdan yerel olarak derleyip `mods\BotW-Turkce-Yama\romfs\` içine kurar ve `lang/` menü paketini kopyalar. *(Not: Türkçe karakterler `ğ, ı, İ, ş` için Yöntem 1'deki hazır pakette yer alan hibrit Türkçe font önerilir.)*
+2. **Savage Wind (1.9.0):** **`kurulum.bat`** dosyasına çift tıklayıp açılan pencerede **`savagewind.exe`** dosyasını seçin. `BotwTr.exe`, `metin/tr/` içindeki 1.060 JSON dosyasını kendi yasal `Bootup_EUen.pack` / `Bootup_USen.pack` dosyalarınızdan yerel olarak derleyip `mods\BotW-Turkce-Yama\romfs\` içine kurar ve `lang/` menü paketini kopyalar.
+3. **Diğer sürümler (ör. Switch 1.6.0):** `BotwTr.exe build` komutuna **`--ignore-missing`** bayrağını eklediğinizde, hedef sürümde bulunmayan 1.9.0 girdileri otomatik atlanarak tek komutla kayıpsız derleme yapılır:
+   ```bash
+   araclar/bin/BotwTr.exe build "Bootup_EUen.pack" "metin/tr" "cikti" --ignore-missing
+   ```
+4. **Birim Testleri (xUnit):** Binary format motorunu (`Yaz0`, `SARC`, `MSBT`, `RSTB`, `CRC32`) doğrulamak için:
+   ```bash
+   dotnet test araclar/BotwTr.Tests
+   ```
 
 ### Yöntem 5: Yalnızca Savage Wind İstemci Menülerini Türkçe Yapmak
 * `lang\en.txt` ve `lang\tr.txt` dosyalarını `savagewind.ini` dosyasının yanındaki `lang\` klasörüne kopyalamanız yeterlidir.
@@ -98,7 +105,8 @@ Bugüne kadar internette dolaşan çoğu *Breath of the Wild* Türkçe yaması; 
 * `metin/tr/` — 1.059 dosyalık %100 Türkçe yerelleştirme veritabanı (açık, okunabilir JSON)
 * `sozluk/` — Ortak terminoloji sözlüğü (`glossary.json`) ve Faz 1–2–3 üslup/lehçe rehberleri
 * `lang/` — Savage Wind PC istemcisi Türkçe dil paketi (`en.txt`, `tr.txt`)
-* `araclar/BotwTr/` — Açık kaynak .NET 10 / C# SARC + Yaz0 + MSBT + RSTB yama derleyici ve QA aracı
+* `araclar/BotwTr/` — Açık kaynak .NET 10 / C# SARC + Yaz0 + MSBT + RSTB yama derleyici (`--ignore-missing` çoklu sürüm desteği) ve QA aracı
+* `araclar/BotwTr.Tests/` — `Yaz0`, `SARC`, `MSBT`, `RSTB` ve `CRC32` için xUnit birim test paketi (`dotnet test`)
 * `ceviri_raporu.md` — Detaylı kategori ve bölge raporu
 
 ---

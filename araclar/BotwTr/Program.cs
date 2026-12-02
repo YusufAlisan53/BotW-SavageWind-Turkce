@@ -1,7 +1,7 @@
 // BotwTr - BOTW 1.9.0 (Savage Wind) Turkce yama araci
 //   roundtrip <Bootup_XXxx.pack>                         kayipsizlik testi
 //   extract   <Bootup_XXxx.pack> <cikis_klasoru>          metinleri JSON olarak cikar
-//   build     <Bootup_XXxx.pack> <tr_klasoru> <yama_klasoru> --rstb <ResourceSizeTable> [--font <yeni_font> <orijinal_font>]
+//   build     <Bootup_XXxx.pack> <tr_klasoru> <yama_klasoru> [--rstb <ResourceSizeTable>] [--font <yeni_font> <orijinal_font>] [--ignore-missing]
 //   fontcheck <Font_XX.sbfarc> [karakterler]             yazi tipinde karakter var mi
 //   mergefont <orijinal_font> <tr_font> <cikis_font>     1.9.0 hibrit Turkce font uret
 //   qa        <en_dir> <tr_dir> [--glossary g] [--font f] ceviriyi etiket/font/sozluk acisindan denetle
@@ -189,10 +189,12 @@ static class Program
     {
         string packPath = a[1], trDir = a[2], outRoot = a[3];
         string? rstbPath = null, fontNew = null, fontOrig = null;
+        bool ignoreMissing = false;
         for (int i = 4; i < a.Length; i++)
         {
             if (a[i] == "--rstb") rstbPath = a[++i];
             else if (a[i] == "--font") { fontNew = a[++i]; fontOrig = a[++i]; }
+            else if (a[i] == "--ignore-missing") ignoreMissing = true;
         }
 
         var packBytes = File.ReadAllBytes(packPath);
@@ -201,13 +203,17 @@ static class Program
         var ssarc = pack.Get(msgName);
         var inner = Sarc.Parse(ssarc);
 
-        int changedFiles = 0, changedTexts = 0, errors = 0, reordered = 0;
+        int changedFiles = 0, changedTexts = 0, errors = 0, reordered = 0, skippedFiles = 0, skippedLabels = 0;
         var repl = new Dictionary<string, byte[]>();
         foreach (var trFile in Directory.Exists(trDir) ? Directory.GetFiles(trDir, "*.json", SearchOption.AllDirectories) : Array.Empty<string>())
         {
             if (Path.GetFileName(trFile).StartsWith('_')) continue;
             var j = JsonSerializer.Deserialize<MsgFileJ>(File.ReadAllText(trFile, Encoding.UTF8), Json)!;
-            if (!inner.Files.Any(f => f.Name == j.File)) { Console.WriteLine($"HATA {trFile}: oyunda {j.File} yok"); errors++; continue; }
+            if (!inner.Files.Any(f => f.Name == j.File))
+            {
+                if (ignoreMissing) { skippedFiles++; continue; }
+                Console.WriteLine($"HATA {trFile}: oyunda {j.File} yok"); errors++; continue;
+            }
             var m = Msbt.Parse(inner.Get(j.File));
             var texts = m.Texts.ToList();
             var byLabel = Enumerable.Range(0, m.Labels.Count).ToDictionary(i => m.Labels[i]);
@@ -215,8 +221,16 @@ static class Program
             foreach (var e in j.Entries)
             {
                 if (string.IsNullOrEmpty(e.Tr)) continue;
-                if (!byLabel.TryGetValue(e.Label, out int idx)) { Console.WriteLine($"HATA {j.File} [{e.Label}]: etiket oyunda yok"); errors++; continue; }
+                if (!byLabel.TryGetValue(e.Label, out int idx))
+                {
+                    if (ignoreMissing) { skippedLabels++; continue; }
+                    Console.WriteLine($"HATA {j.File} [{e.Label}]: etiket oyunda yok"); errors++; continue;
+                }
                 var src = m.Texts[idx];
+                if (ignoreMissing && string.IsNullOrEmpty(e.En) && !string.IsNullOrEmpty(src))
+                {
+                    skippedLabels++; continue;
+                }
                 var ts = Tags(src);
                 var tt = Tags(e.Tr);
                 if (!ts.OrderBy(x => x, StringComparer.Ordinal).SequenceEqual(tt.OrderBy(x => x, StringComparer.Ordinal), StringComparer.Ordinal))
@@ -249,6 +263,8 @@ static class Program
         Directory.CreateDirectory(Path.GetDirectoryName(packOut)!);
         File.WriteAllBytes(packOut, packNew);
         Console.WriteLine($"{changedTexts} metin / {changedFiles} dosya cevrildi ({reordered} metinde etiket sirasi degisti)");
+        if (ignoreMissing && (skippedFiles > 0 || skippedLabels > 0))
+            Console.WriteLine($"[--ignore-missing] hedef surumde bulunmayan/uyumsuz {skippedFiles} dosya ve {skippedLabels} etiket atlandi");
         Console.WriteLine($"Msg SARC {inner.Raw.Length:N0} -> {innerNew.Length:N0} B; paket {packBytes.Length:N0} -> {packNew.Length:N0} B -> {packOut}");
 
         byte[]? fontBytes = null;
