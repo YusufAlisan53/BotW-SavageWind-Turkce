@@ -112,12 +112,16 @@ Bugüne kadar internette dolaşan çoğu *Breath of the Wild* Türkçe yaması; 
 ---
 
 ## Emeği Geçenler ve İletişim
-* **Türkçe Yerelleştirme & Proje Geliştiricisi:** **Yusuf Talha Alişan**
-Hazır sitelerden eski savagewind versiyonlarını kurup da iletişime geçmeyin yama güncel ve çalışıyor
-Savagewind kurulumlarıyla ilgili de iletişime geçmeyin ben portlamadım kurulum adımları basit
-Yamayla ilgili sorun olursa takılma kötü çeviri gecikme gibi elbette yardımcı olmaktan zevk alırım teşekkürler
-  * GitHub: [github.com/YusufAlisan53](https://github.com/YusufAlisan53)
-  * X (Twitter): [x.com/benyudufbey](https://x.com/benyudufbey)
-  * Instagram: [instagram.com/yusuftalisan](https://www.instagram.com/yusuftalisan/)
+
+- **Türkçe Yerelleştirme & Proje Geliştiricisi:** **Yusuf Talha Alişan**
+- **GitHub:** [github.com/YusufAlisan53](https://github.com/YusufAlisan53)
+- **X (Twitter):** [x.com/benyudufbey](https://x.com/benyudufbey)
+
+> **İletişime Geçmeden Önce Lütfen Okuyun**
+>
+> Bu proje yalnızca **Türkçe yerelleştirme** çalışmasıdır; Savage Wind PC portunun geliştiricisi değilim. Yama günceldir ve resmi sürüm üzerinde sorunsuz çalışmaktadır.
+>
+> - ❌ **Destek Verilmeyen Konular:** Üçüncü parti sitelerden indirilen eski/hazır (repack) Savage Wind sürümleri, oyun dosyası temini ve genel Savage Wind kurulum sorunları için lütfen iletişime geçmeyin. Kurulum adımları yukarıda açıkça belirtilmiştir; port kaynaklı sorunlar için Savage Wind'in kendi topluluğuna başvurun.
+> - ✅ **Yama Desteği & Geri Bildirim:** Çeviri hatası, yazım yanlışı, metin taşması veya doğrudan yamadan kaynaklanan takılma/gecikme gibi sorunlar için [GitHub Issues](https://github.com/YusufAlisan53/BotW-SavageWind-Turkce/issues) üzerinden ya da yukarıdaki hesaplardan ulaşabilirsiniz; memnuniyetle yardımcı olurum.
 
 *Bu projedeki özgün Türkçe çeviri metinleri, sözlük ve rehberler **[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.tr)** (Atıf zorunlu, ticari kullanım/parayla satış yasak, türevler aynı lisansla ücretsiz paylaşılmalı), `BotwTr` araç kodları ise **MIT Lisansı** ile korunmaktadır. Ayrıntılar için [LICENSE](LICENSE) dosyasına bakın. The Legend of Zelda: Breath of the Wild, Nintendo'nun tescilli markasıdır.*
