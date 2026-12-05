@@ -113,6 +113,9 @@ Bugüne kadar internette dolaşan çoğu *Breath of the Wild* Türkçe yaması; 
 
 ## Emeği Geçenler ve İletişim
 * **Türkçe Yerelleştirme & Proje Geliştiricisi:** **Yusuf Talha Alişan**
+Hazır sitelerden eski savagewind versiyonlarını kurup da lütfen iletişime geçmeyin yama güncel ve çalışıyor
+Savagewind kurulumlarıyla ilgili de lütfen iletişime geçmeyin ben portlamadım kurulum adımları basit
+Yamayla ilgili sorun olursa takılma kötü çeviri gecikme gibi elbette yardımcı olmaktan zevk alırım teşekkürler
   * GitHub: [github.com/YusufAlisan53](https://github.com/YusufAlisan53)
   * X (Twitter): [x.com/benyudufbey](https://x.com/benyudufbey)
   * Instagram: [instagram.com/yusuftalisan](https://www.instagram.com/yusuftalisan/)
