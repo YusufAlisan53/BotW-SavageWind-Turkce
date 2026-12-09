@@ -19,6 +19,8 @@ Türkçe karakter destekli özel font, hem Avrupa (`EUen`) hem Amerika (`USen`) 
 
 *(1.9.0 ve 1.6.0 paketlerini birbirinin yerine kurmayın. Tüm sürümler: [Releases](https://github.com/YusufAlisan53/BotW-SavageWind-Turkce/releases/latest))*
 
+* **SWMM+ / UKMM kullananlar:** Mod yöneticisinden tek tıkla kurulum için [GameBanana](https://gamebanana.com/mods/753640) sayfasını kullanabilirsiniz.
+
 ---
 
 ## Kurulum
