@@ -6,17 +6,18 @@ Türkçe karakter destekli özel font, hem Avrupa (`EUen`) hem Amerika (`USen`) 
 
 ---
 
-## İndirme ve Platform Uyumluluğu
+## Hemen İndir (Tek Tıkla Doğru Paket)
 
-| Platform & Oyun Sürümü | Durum | İndirilecek Paket |
-| :--- | :---: | :--- |
-| **Windows PC, Steam Deck, Linux, ROG Ally, Legion Go** *(Savage Wind `0.7.1+` — **v1.9.0**)* | ✅ Tam Uyumlu | [**1.9.0 PC Paketini İndir**](https://github.com/YusufAlisan53/BotW-SavageWind-Turkce/releases/latest) |
-| **Nintendo Switch** *(Atmosphère / LayeredFS — **v1.6.0**)* | ✅ Gerçek Switch'te Test Edildi | [**1.6.0 Switch Paketini İndir**](https://github.com/YusufAlisan53/BotW-SavageWind-Turkce/releases/latest) |
-| **Switch Emülatörleri** *(Ryujinx, Yuzu, Eden, Citron — **v1.6.0 / v1.9.0**)* | ✅ Format Uyumlu | Oyun sürümünüze göre **1.6.0** veya **1.9.0** ZIP |
-| **Nintendo Switch** *(Atmosphère / LayeredFS — **v1.9.0**)* | 🧪 Deneysel | [**1.9.0 Paketini İndir**](https://github.com/YusufAlisan53/BotW-SavageWind-Turkce/releases/latest) |
-| **Cemu (Wii U — v1.5.0)** | ❌ Uyumlu Değil | *Farklı Wii U (Big-Endian) mimarisi* |
+> **⚠️ Dikkat:** Sağ üstteki yeşil **`<> Code → Download ZIP`** veya Releases altındaki **`Source code (zip)`** dosyasını **indirmeyin**. Aşağıdan kendi platformunuza tıklayın, doğru paket doğrudan inecektir:
 
-> **Önemli:** `1.9.0` ve `1.6.0` paketlerini birbirinin yerine **kurmayın** — her zaman kendi oyun sürümünüze ait paketi indirin.
+| Nerede Oynuyorsun? | İndirilecek Paket (Direkt İndirme) | Durum |
+| :--- | :--- | :---: |
+| **PC, Steam Deck, Linux, ROG Ally, Legion Go** *(Savage Wind `0.7.1+` — Oyun `v1.9.0`)* | [**⬇️ PC Türkçe Yama İndir (v1.3.0)**](https://github.com/YusufAlisan53/BotW-SavageWind-Turkce/releases/download/v1.3.0/BotW-1.9.0-SavageWind-PC-Turkce-v1.3.0.zip) | ✅ Tam Uyumlu |
+| **Nintendo Switch** *(Atmosphère — Oyun `v1.6.0`)* & **Emülatörler** *(Ryujinx / Yuzu / Eden — `v1.6.0`)* | [**⬇️ Switch / Emülatör `1.6.0` İndir (v1.3.0)**](https://github.com/YusufAlisan53/BotW-SavageWind-Turkce/releases/download/v1.3.0/BotW-1.6.0-Switch-Emulator-Turkce-v1.3.0.zip) | ✅ Switch'te Test Edildi |
+| **Switch / Emülatör** *(Oyun `v1.9.0`)* | [**⬇️ `1.9.0` Paketini İndir (v1.3.0)**](https://github.com/YusufAlisan53/BotW-SavageWind-Turkce/releases/download/v1.3.0/BotW-1.9.0-SavageWind-PC-Turkce-v1.3.0.zip) | 🧪 Deneysel |
+| **Cemu (Wii U — `v1.5.0`)** | *Desteklenmez (farklı Wii U mimarisi)* | ❌ Uyumlu Değil |
+
+> **Önemli:** Oyun sürümünüz `1.9.0` ise **`1.9.0`**, `1.6.0` ise **`1.6.0`** paketini indirin — ikisini birbirinin yerine **kurmayın**. Tüm sürümler için: [Releases](https://github.com/YusufAlisan53/BotW-SavageWind-Turkce/releases/latest)
 
 ---
 
