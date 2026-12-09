@@ -6,40 +6,36 @@ Türkçe karakter destekli özel font, hem Avrupa (`EUen`) hem Amerika (`USen`) 
 
 ---
 
-## Hemen İndir (Tek Tıkla Doğru Paket)
+## Hemen İndir
 
-> **⚠️ Dikkat:** Sağ üstteki yeşil **`<> Code → Download ZIP`** veya Releases altındaki **`Source code (zip)`** dosyasını **indirmeyin**. Aşağıdan kendi platformunuza tıklayın, doğru paket doğrudan inecektir:
+> **Dikkat:** Yeşil **Code → Download ZIP** veya **Source code** dosyalarını indirmeyin. Platformunuza tıklayın, doğru paket doğrudan iner:
 
-| Nerede Oynuyorsun? | İndirilecek Paket (Direkt İndirme) | Durum |
+| Platform | Direkt İndirme | Durum |
 | :--- | :--- | :---: |
-| **PC, Steam Deck, Linux, ROG Ally, Legion Go** *(Savage Wind `0.7.1+` — Oyun `v1.9.0`)* | [**⬇️ PC Türkçe Yama İndir (v1.3.0)**](https://github.com/YusufAlisan53/BotW-SavageWind-Turkce/releases/download/v1.3.0/BotW-1.9.0-SavageWind-PC-Turkce-v1.3.0.zip) | ✅ Tam Uyumlu |
-| **Nintendo Switch** *(Atmosphère — Oyun `v1.6.0`)* & **Emülatörler** *(Ryujinx / Yuzu / Eden — `v1.6.0`)* | [**⬇️ Switch / Emülatör `1.6.0` İndir (v1.3.0)**](https://github.com/YusufAlisan53/BotW-SavageWind-Turkce/releases/download/v1.3.0/BotW-1.6.0-Switch-Emulator-Turkce-v1.3.0.zip) | ✅ Switch'te Test Edildi |
-| **Switch / Emülatör** *(Oyun `v1.9.0`)* | [**⬇️ `1.9.0` Paketini İndir (v1.3.0)**](https://github.com/YusufAlisan53/BotW-SavageWind-Turkce/releases/download/v1.3.0/BotW-1.9.0-SavageWind-PC-Turkce-v1.3.0.zip) | 🧪 Deneysel |
-| **Cemu (Wii U — `v1.5.0`)** | *Desteklenmez (farklı Wii U mimarisi)* | ❌ Uyumlu Değil |
+| **PC, Steam Deck, Linux, El Konsolları** (Savage Wind 0.7.1+ · Oyun 1.9.0) | [**⬇️ PC Türkçe Yama (v1.3.0)**](https://github.com/YusufAlisan53/BotW-SavageWind-Turkce/releases/download/v1.3.0/BotW-1.9.0-SavageWind-PC-Turkce-v1.3.0.zip) | ✅ Tam Uyumlu |
+| **Nintendo Switch & Emülatörler** (Atmosphère, Ryujinx, Yuzu, Eden · Oyun 1.6.0) | [**⬇️ Switch / Emülatör 1.6.0 (v1.3.0)**](https://github.com/YusufAlisan53/BotW-SavageWind-Turkce/releases/download/v1.3.0/BotW-1.6.0-Switch-Emulator-Turkce-v1.3.0.zip) | ✅ Switch'te Test Edildi |
+| **Switch / Emülatör** (Oyun 1.9.0) | [**⬇️ 1.9.0 Paketi (v1.3.0)**](https://github.com/YusufAlisan53/BotW-SavageWind-Turkce/releases/download/v1.3.0/BotW-1.9.0-SavageWind-PC-Turkce-v1.3.0.zip) | 🧪 Deneysel |
+| **Cemu (Wii U — 1.5.0)** | *Desteklenmez (farklı Wii U mimarisi)* | ❌ Uyumlu Değil |
 
-> **Önemli:** Oyun sürümünüz `1.9.0` ise **`1.9.0`**, `1.6.0` ise **`1.6.0`** paketini indirin — ikisini birbirinin yerine **kurmayın**. Tüm sürümler için: [Releases](https://github.com/YusufAlisan53/BotW-SavageWind-Turkce/releases/latest)
+*(1.9.0 ve 1.6.0 paketlerini birbirinin yerine kurmayın. Tüm sürümler: [Releases](https://github.com/YusufAlisan53/BotW-SavageWind-Turkce/releases/latest))*
 
 ---
 
 ## Kurulum
 
-### 1. Windows PC, ROG Ally & Legion Go (Savage Wind `0.7.1+` — v1.9.0)
-1. [**Releases**](https://github.com/YusufAlisan53/BotW-SavageWind-Turkce/releases/latest) sayfasından **`1.9.0`** ZIP paketini indirip bir klasöre çıkarın.
-2. İçindeki **`otomatik_kur.bat`** dosyasına çift tıklayın ve açılan pencerede **`savagewind.exe`** dosyasını seçin.
-3. Yama otomatik kurulup Mod Yöneticisi'nde etkinleştirilir ve Savage Wind `0.7.1` ile resmi olarak eklenen ([PR #1396](https://github.com/Revivedx/SavageWindRecomp/pull/1396)) yerleşik Türkçe menü (`SAVAGEWIND_MENU_LANG=tr`) otomatik açılır. Hem Avrupa (`EUen`) hem Amerika (`USen`) desteklendiği için ek dil ayarı yapmadan doğrudan oyunu başlatabilirsiniz! *(Eski `0.7.0-beta.1` kullanıyorsanız Savage Wind'i güncelleyin veya `v1.2.0` paketini kullanın.)*
+### 1. Windows PC, ROG Ally & Legion Go (Savage Wind 0.7.1+ · Oyun 1.9.0)
+* **Otomatik (Önerilen):** ZIP'i çıkarıp `otomatik_kur.bat` dosyasını çalıştırın ve `savagewind.exe`'yi seçin. Oyun yaması ve yerleşik Türkçe menü ([PR #1396](https://github.com/Revivedx/SavageWindRecomp/pull/1396)) otomatik kurulur.
+* **Manuel:** ZIP içindeki `mods` klasörünü `savagewind.exe` yanına kopyalayıp **Modlar (Mods)** altından açın. Türkçe PC menüsü için **General → Launch options** kısmına `SAVAGEWIND_MENU_LANG=tr` ekleyin.
+* *(Eski 0.7.0-beta.1 kullanıyorsanız Savage Wind'i 0.7.1+ sürümüne güncelleyin veya arşivdeki v1.2.0 paketini kullanın.)*
 
-### 2. Steam Deck & Linux (Savage Wind `0.7.1+` — v1.9.0)
-1. **`1.9.0`** ZIP içindeki **`mods`** klasörünü Savage Wind veri klasörüne kopyalayın (varsayılan: `~/.local/share/savagewind/`).
-2. **Savage Wind Configuration → Modlar (Mods)** altından **`BotW-Turkce-Yama`** modunu açın (ON).
-3. Resmi yerleşik Türkçe PC menüsü için ([PR #1396](https://github.com/Revivedx/SavageWindRecomp/pull/1396)) **General → Launch options** bölümüne `SAVAGEWIND_MENU_LANG=tr` ekleyin ve oyunu başlatın.
+### 2. Steam Deck & Linux (Savage Wind 0.7.1+ · Oyun 1.9.0)
+* ZIP içindeki `mods` klasörünü `~/.local/share/savagewind/` içine kopyalayıp **Modlar (Mods)** altından açın.
+* Türkçe PC menüsü için ([PR #1396](https://github.com/Revivedx/SavageWindRecomp/pull/1396)) **General → Launch options** bölümüne `SAVAGEWIND_MENU_LANG=tr` ekleyin.
 
-### 3. Nintendo Switch (Atmosphère) & Switch Emülatörleri (v1.6.0 / v1.9.0)
-> Kurulumdan önce kayıt (**save**) yedeği almanız önerilir.
-
-* **Switch `v1.6.0` (Gerçek Switch OLED'de test edildi ✅):** `1.6.0` ZIP içindeki `atmosphere` klasörünü doğrudan microSD kartın ana dizinine kopyalayın (`sdmc:/atmosphere/contents/01007EF00011E000/romfs/`).
-* **Switch `v1.9.0`:** `1.9.0` ZIP içindeki `mods/BotW-Turkce-Yama/romfs/` klasörünü `sdmc:/atmosphere/contents/01007EF00011E000/romfs/` konumuna kopyalayın.
-* **Switch Emülatörleri (Ryujinx / Yuzu / Eden / Citron):** Paketteki `romfs` klasörünü oyunun Mod klasöründe yeni bir klasör (ör. `BotW-Turkce-Yama`) içine atın.
-* Sistem/emülatör dilinin **English** olması yeterlidir (hem **Europe** hem **The Americas** otomatik desteklenir).
+### 3. Nintendo Switch & Emülatörler (Oyun 1.6.0 / 1.9.0)
+* **Nintendo Switch (Atmosphère — 1.6.0):** Önce save yedeği alın. 1.6.0 ZIP'indeki `atmosphere` klasörünü SD kartın ana dizinine kopyalayın (dil **English**).
+* **Nintendo Switch (Atmosphère — 1.9.0):** 1.9.0 ZIP'indeki `mods/BotW-Turkce-Yama/romfs` klasörünü `sdmc:/atmosphere/contents/01007EF00011E000/romfs` konumuna kopyalayın.
+* **Emülatörler (Ryujinx, Yuzu, Eden, Citron):** Oyuna sağ tık → **Mod Klasörünü Aç** → yeni bir klasör açıp ZIP'teki `romfs` klasörünü içine atın (dil **English**).
 
 ---
 
