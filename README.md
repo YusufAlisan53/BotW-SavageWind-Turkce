@@ -13,7 +13,7 @@
 ![Çeviri Oranı](https://img.shields.io/badge/Çeviri-100%25_(Ana_Oyun_%2B_2_DLC)-10B981?style=for-the-badge)
 ![Kelime](https://img.shields.io/badge/Kelime-287.432-3B82F6?style=for-the-badge)
 ![.NET 10](https://img.shields.io/badge/BotwTr-.NET_10_C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Resmi PR](https://img.shields.io/badge/Savage_Wind-PR_%231396_Resmi_TR_UI-0D9488?style=for-the-badge)
+[![Resmi PR](https://img.shields.io/badge/Savage_Wind-PR_%231396_%26_%231529_TR_UI-0D9488?style=for-the-badge)](https://github.com/Revivedx/SavageWindRecomp/pull/1396)
 
 <p>
   <strong>The Legend of Zelda: Breath of the Wild (Ana Oyun + 2 DLC) için sıfırdan hazırlanmış %100 ücretsiz, reklamsız, açık kaynak Türkçe yerelleştirme (287.432 kelime · 1.060 dosya).</strong>
@@ -21,9 +21,9 @@
 
 <p>
   <a href="#indir"><strong>⬇️ Hemen İndir</strong></a> &nbsp;·&nbsp;
-  <a href="#-neden-bu-yama"><strong>Öne Çıkanlar</strong></a> &nbsp;·&nbsp;
-  <a href="#-kurulum"><strong>Kurulum</strong></a> &nbsp;·&nbsp;
-  <a href="#-yerelleştirme-mimarisi"><strong>Mimari</strong></a> &nbsp;·&nbsp;
+  <a href="#neden"><strong>Öne Çıkanlar</strong></a> &nbsp;·&nbsp;
+  <a href="#kurulum"><strong>Kurulum</strong></a> &nbsp;·&nbsp;
+  <a href="#mimari"><strong>Mimari</strong></a> &nbsp;·&nbsp;
   <a href="#iletisim"><strong>İletişim</strong></a>
 </p>
 
@@ -67,6 +67,7 @@
 
 <br />
 
+<a id="neden"></a>
 ## ✨ Neden Bu Yama?
 
 <table>
@@ -77,7 +78,7 @@
     </td>
     <td width="33.3%" valign="top">
       <h3>🎮 Resmi Savage Wind Türkçe Arayüz</h3>
-      <p>Savage Wind başlatıcı ve F1 ayar menüleri de %100 Türkçeleştirilip <a href="https://github.com/Revivedx/SavageWindRecomp/pull/1396"><strong>PR #1396</strong></a> ile <strong>Savage Wind 0.7.1</strong> sürümüne resmi olarak eklendi.</p>
+      <p>Savage Wind başlatıcı ve F1 ayar menüleri %100 Türkçeleştirilip <a href="https://github.com/Revivedx/SavageWindRecomp/pull/1396"><strong>PR #1396</strong></a> ile <strong>0.7.1</strong>'e eklendi; <a href="https://github.com/Revivedx/SavageWindRecomp/pull/1529"><strong>PR #1529</strong></a> ile <strong>0.7.2+</strong>'da Türkçe sistemlerde otomatik açılır.</p>
     </td>
     <td width="33.3%" valign="top">
       <h3>🛡️ Bölge Derdi ve Çakışma Yok</h3>
@@ -92,11 +93,12 @@
 
 <br />
 
+<a id="kurulum"></a>
 ## 🛠️ Kurulum
 
 ### 1. Windows PC &amp; El Konsolları *(SWMM+ Kullanmıyorsan)*
 - **Tek Tıkla (Önerilen):** 1.9.0 ZIP'ini çıkar → `otomatik_kur.bat` çalıştır → `savagewind.exe` seç. Oyun yaması ve Türkçe PC menüsü otomatik kurulur.
-- **Manuel:** ZIP'teki `mods\BotW-Turkce-Yama` klasörünü `savagewind.exe` yanındaki `mods` klasörüne at → **Settings → Mods** altından aç. Türkçe PC menüsü için **General → Launch options** kısmına `SAVAGEWIND_MENU_LANG=tr` ekle.
+- **Manuel:** ZIP'teki `mods\BotW-Turkce-Yama` klasörünü `savagewind.exe` yanındaki `mods` klasörüne at → **Settings → Mods** altından aç. *(Savage Wind **0.7.2+**'da Türkçe sistemde menüler otomatik Türkçe açılır; `0.7.1` veya İngilizce Windows için **General → Launch options** kısmına `SAVAGEWIND_MENU_LANG=tr` ekle.)*
 - *(Eski 0.7.0-beta.1 kullanıyorsan Savage Wind'i 0.7.1+ sürümüne güncelle veya arşivdeki v1.2.0 paketini kullan.)*
 
 ### 2. SWMM+ / UKMM Kullanıyorsan *(Mod Çakışmasını Önler)*
@@ -109,7 +111,7 @@
 
 ### 3. Steam Deck &amp; Linux
 - 1.9.0 ZIP'indeki `mods` klasörünü `~/.local/share/savagewind/` içine at → **Modlar**'dan aç.
-- Türkçe PC menüsü için **General → Launch options** kısmına `SAVAGEWIND_MENU_LANG=tr` ekle.
+- Savage Wind **0.7.2+**'da Türkçe sistemde menüler otomatik Türkçe açılır; `0.7.1` veya İngilizce sistem için **General → Launch options** kısmına `SAVAGEWIND_MENU_LANG=tr` ekle.
 
 ### 4. Nintendo Switch &amp; Emülatörler
 - **Gerçek Switch (1.6.0 — Test Edildi ✅):** Save yedeği al, 1.6.0 ZIP'indeki `atmosphere` klasörünü SD kartın ana dizinine at (dil **English**). *(1.9.0 için `mods/BotW-Turkce-Yama/romfs` klasörünü `sdmc:/atmosphere/contents/01007EF00011E000/romfs` içine at.)*
@@ -117,6 +119,7 @@
 
 <br />
 
+<a id="mimari"></a>
 ## 🏗️ Yerelleştirme Mimarisi
 
 <div align="center">

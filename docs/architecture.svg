@@ -57,7 +57,7 @@
     <circle cx="894" cy="72" r="2" fill="#6ee7b7"/><circle cx="902" cy="72" r="2" fill="#6ee7b7"/>
     <text x="928" y="69" fill="#f8fafc" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700">Çoklu Platform</text>
     <text x="928" y="88" fill="#6ee7b7" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600">PC · Steam Deck · Switch</text>
-    <text x="880" y="122" fill="#cbd5e1" font-family="Segoe UI, Inter, sans-serif" font-size="12.5">• Savage Wind 0.7.1+ (PR #1396 TR UI)</text>
+    <text x="880" y="122" fill="#cbd5e1" font-family="Segoe UI, Inter, sans-serif" font-size="12.5">• Savage Wind 0.7.1+ (PR #1396 &amp; #1529)</text>
     <text x="880" y="143" fill="#cbd5e1" font-family="Segoe UI, Inter, sans-serif" font-size="12.5">• SWMM+ / UKMM mod birleştirme</text>
     <text x="880" y="164" fill="#cbd5e1" font-family="Segoe UI, Inter, sans-serif" font-size="12.5">• Atmosphère, Ryujinx, Yuzu, Eden</text>
   </g>
